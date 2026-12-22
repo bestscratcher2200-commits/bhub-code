@@ -236,6 +236,40 @@ test("right-click move callback spends energy and starts its cooldown", () => {
   assert.equal(state.moveUses, 1);
 });
 
+test("insufficient energy rejects a move without starting its cooldown", () => {
+  let heldItem = null;
+  const { sandbox } = createWorld(
+    ["smoke-player"],
+    {},
+    {
+      getHeldItem: () => heldItem,
+      getPlayerFacingInfo: () => ({
+        dir: [0, 0, 1],
+        camPos: [0, 0, 0],
+        right: [1, 0, 0],
+        up: [0, 1, 0],
+      }),
+      getEntitiesInRect: () => [],
+      raycastForBlock: () => null,
+      getSelectedInventorySlotI: () => 0,
+    },
+  );
+  sandbox.onPlayerBoughtShopItem("smoke-player", "jjksorcerers", "Gojo");
+  const state = sandbox.jjk["smoke-player"];
+  state.ce = 10;
+  heldItem = {
+    name: sandbox.jjkMoves.Blue.item,
+    attributes: sandbox.jj_90("Blue", state),
+  };
+
+  assert.equal(
+    sandbox.onPlayerAttemptAltAction("smoke-player"),
+    "preventAction",
+  );
+  assert.equal(state.ce, 10, "failed cast does not spend energy");
+  assert.equal(state.cd.Blue, undefined, "failed cast does not start cooldown");
+});
+
 test("placed meshes are tracked until their expiration and then destroyed", () => {
   const { sandbox, calls } = createWorld(
     [],
