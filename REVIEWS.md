@@ -30,7 +30,6 @@ To see a mod's code, add `/code` to its workshop address.
 | Mod | Creator | Notes | Permission stated in code |
 | --- | --- | --- | --- |
 | [Jujutsu Bloxd](https://bloxdhub.com/workshop/jujutsu-bloxd-m6226) | Lokopoko / DraugrStudios | Full source collected from 24 external parts; assembled in `mods/pvp/jujutsu-bloxd/world-code.js` (formatted) with a 150 KB compact install copy. Assembly syntax defects, two queue/function name collisions (scheduler and mesh cleanup), finger-consumption issues, and partial armor-purchase handling were corrected. Node syntax, selected ESLint checks, and 15 mock VM tests covering startup, scheduler, terrain-gated domain activation, move dispatch, inventory handling, and purchases pass. The maintainer confirms the mod works in-game; the mock suite does not independently validate runtime/API behavior or server performance. Startup/join code enables `canAttack`, potentially overriding the world's PvP setting; temporary terrain restoration is in-memory and a reload may leave blocks missing. Abbreviated identifiers and extensive callback wrapping complicate maintenance and compatibility. | No reuse permission found; ask creator |
-| [Free Hyper Rank](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) | Cannoli | Changes name and chat tags only. | Creator's own terms apply; read them first |
 
 ### Skip
 
@@ -42,6 +41,12 @@ To see a mod's code, add `/code` to its workshop address.
 | [Secret Armors!](https://bloxdhub.com/workshop/secret-armors-m7794) | _MRAYYAN__ | Ten `api.giveItem` lines. Useful only as a list of item names. |
 | [NULL'S GEAR](https://bloxdhub.com/workshop/nulls-gear-m8135) | dragonslayer_GOD | Trivial chat trigger (`!die`) that gives pre-enchanted gear. |
 | [vampire mod](https://bloxdhub.com/workshop/vampire-mod-m8138) | dragonslayer_GOD | Basic give item script (`!blood`). |
+| [Free Hyper Rank](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) | Cannoli | Name/chat tag only, not an actual rank; the page says its HYPER tag is inaccurate compared with current Hyper Rank, and the code does not grant the other perks. Its code still uses `bolt`/`zap` icons; the user believes dev and Hyper Rank icons were removed, and the creator warns the tag no longer matches the current rank styling. |
+| [World edit Code !!](https://bloxdhub.com/workshop/world-edit-code-m2602) | itarQ_ | Powerful shape/terrain generation, but any player can enqueue arbitrary radii or terrain dimensions; commands have no role gate, per-job bounds, or queue limit. Potential for griefing and server load. |
+| [Shop code](https://bloxdhub.com/workshop/shop-code-m1153) | PVP_Rowdy_yt | Small two-item shop example, but it replaces `onPlayerBoughtShopItem`, assumes a particular rich-text layout for price parsing, and grants the item after a balance check without verifying payment removal. Not a safe general-purpose shop. |
+| [More Capes! (Updated)](https://bloxdhub.com/workshop/more-capes-updated-m7426) | _MRAYYAN__ | Cosmetic attachment script; it assigns `onPlayerChat`, `tick`, and `onPlayerLeave`, so it conflicts with other mods, and processes every chat message as a cape command. The rainbow sequence includes only eight colors despite additional manual cape names. | None found |
+| [Black Hole Staff](https://bloxdhub.com/workshop/black-hole-staff-m5076) | aaaaaaaaaaaaaaaa | Applies velocity and freezing effects to nearby players and mobs, with high-volume particle effects; substantial griefing/performance risk for public worlds. | None found |
+| [BEACONS In Bloxd!!!](https://bloxdhub.com/workshop/beacons-in-bloxd-m2637) | GreatJake | The six beacon buffs are interesting, but every player tick removes these effect types whenever the mod does not see its own selected beacon buff, potentially cancelling effects from other code. Dirty-beacon rescans inspect expanding square layers up to 50 blocks deep and can perform a very large number of block reads per beacon. Not a safe lightweight add-on without performance/effect ownership fixes. | Credit requested in source |
 
 ### Durability pickaxe bug
 

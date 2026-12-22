@@ -48,10 +48,15 @@ mods/<category>/<mod>/
 | [Jujutsu Bloxd](mods/pvp/jujutsu-bloxd/) | Lokopoko / DraugrStudios | `pvp` / `minigames` | In-game confirmed; 15 mock smoke tests pass | [Bloxdhub](https://bloxdhub.com/workshop/jujutsu-bloxd-m6226) |
 | [Free.Skins!!!](mods/cosmetic/free-skins/) | sir_groxYT | `cosmetic` | Collected; 12 presets; merge callbacks and verify APIs | [Bloxdhub](https://bloxdhub.com/workshop/freeskins-m8141) |
 | [Ore Alert (Staff Only)](mods/admin/ore-alert-staff-only/) | FraseTheDoctor | `admin` | Collected; configure staff names; not an x-ray detector | [Bloxdhub](https://bloxdhub.com/workshop/ore-alert-staff-only-m8140) |
-| Free Hyper Rank | Cannoli | `cosmetic` | Maybe (terms need checking; low feature scope) | [Bloxdhub](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) |
+| Free Hyper Rank | Cannoli | `cosmetic` | Skip (creator says tag is inaccurate/outdated; icon styling may be obsolete; no actual rank perks) | [Bloxdhub](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) |
+| More Capes! (Updated) | _MRAYYAN__ | `cosmetic` | Skip (chat callback hijacks normal messages; rainbow sequence omits several advertised colors) | [Bloxdhub](https://bloxdhub.com/workshop/more-capes-updated-m7426) |
+| Black Hole Staff | aaaaaaaaaaaaaaaa | `pvp` | Skip (extreme particle/entity force effects; performance and grief risk) | [Bloxdhub](https://bloxdhub.com/workshop/black-hole-staff-m5076) |
+| BEACONS In Bloxd!!! | GreatJake | `survival` | Skip (effect removal conflicts; expensive full-base rescans) | [Bloxdhub](https://bloxdhub.com/workshop/beacons-in-bloxd-m2637) |
 | ALL THE TITTLES IN BLOXD.IO (V6.00) UPDATE | TechKing531 | `cosmetic` | Skip (Broken top-level variables) | [Bloxdhub](https://bloxdhub.com/workshop/all-the-tittles-in-bloxdio-v600-update-m3562) |
 | 67 mob | ilja_YT | `mobs` | Skip (Empty placeholder) | [Bloxdhub](https://bloxdhub.com/workshop/67-mob-m8027) |
 | Grappling Hook | FraseTheDoctor | `survival` | Skip (Trivial velocity launch) | [Bloxdhub](https://bloxdhub.com/workshop/grappling-hook-m8142) |
+| World edit Code !! | itarQ_ | `admin` / `building` | Skip (unrestricted, unbounded block-writing commands) | [Bloxdhub](https://bloxdhub.com/workshop/world-edit-code-m2602) |
+| Shop code | PVP_Rowdy_yt | `other` | Skip (fragile purchase callback and payment handling) | [Bloxdhub](https://bloxdhub.com/workshop/shop-code-m1153) |
 | Secret Armors! | _MRAYYAN__ | `survival` | Skip (Basic give-item script) | [Bloxdhub](https://bloxdhub.com/workshop/secret-armors-m7794) |
 | NULL'S GEAR | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/nulls-gear-m8135) |
 | vampire mod | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/vampire-mod-m8138) |
