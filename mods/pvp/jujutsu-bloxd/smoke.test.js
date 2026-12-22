@@ -120,6 +120,12 @@ test("startup with a player, join callback, and live tick do not throw", () => {
   assert.doesNotThrow(() => sandbox.tick());
   assert.equal(sandbox.playerCommand("smoke-player", "jjk"), true);
   assert.equal(sandbox.playerCommand("smoke-player", "summon special"), false);
+  assert.equal(sandbox.playerCommand("smoke-player", "admin"), true);
+  assert.equal(
+    calls.filter(([method]) => method === "openShop").length,
+    1,
+    "non-admin cannot open the admin panel",
+  );
   assert.ok(calls.some(([method]) => method === "openShop"));
   assert.equal(
     calls.some(([method]) => method === "attemptSpawnMob"),
@@ -195,4 +201,74 @@ test("a failed inventory removal does not grant finger effects", () => {
 
   assert.equal(sandbox.jj_4w("smoke-player"), true);
   assert.equal(state.fingers, 0, "failed removal must not grant progression");
+});
+
+function createArmorPurchaseHarness(giveItem) {
+  const slots = Array(46).fill(null);
+  let coinRemovals = 0;
+  const { sandbox } = createWorld(
+    [],
+    {},
+    {
+      getInventoryItemAmount: () => 500,
+      getInventoryFreeSlotCount: () => 4,
+      getItemSlot: (_playerId, slot) => slots[slot],
+      giveItem: (playerId, itemName, amount, attributes) =>
+        giveItem(slots, playerId, itemName, amount, attributes),
+      setItemSlot: (_playerId, slot, itemName, amount, attributes) => {
+        slots[slot] =
+          itemName === "Air" ? null : { name: itemName, amount, attributes };
+      },
+      removeItemName: () => coinRemovals++,
+    },
+  );
+  return {
+    sandbox,
+    slots,
+    get coinRemovals() {
+      return coinRemovals;
+    },
+  };
+}
+
+test("failed cursed-armor grant rolls back partial inventory changes", () => {
+  let attempts = 0;
+  const { sandbox, slots, coinRemovals } = createArmorPurchaseHarness(
+    (inventory, _playerId, itemName, amount, attributes) => {
+      attempts++;
+      if (attempts === 3) return 0;
+      const slot = inventory.findIndex((item) => item === null);
+      inventory[slot] = { name: itemName, amount, attributes };
+      return 1;
+    },
+  );
+  const existingItem = {
+    name: "Dirt",
+    amount: 37,
+    attributes: { customAttributes: { test: "preserve" } },
+  };
+  slots[0] = existingItem;
+
+  sandbox.jj_7j("smoke-player", "set:Simple Domain");
+  assert.equal(attempts, 3, "stop after the first failed grant");
+  assert.deepEqual(slots[0], existingItem, "rollback preserves existing items");
+  assert.ok(
+    slots.slice(1).every((item) => item === null),
+    "rollback removes partial set",
+  );
+  assert.equal(coinRemovals, 0, "failed set purchase does not charge coins");
+});
+
+test("successful cursed-armor grant charges once after all four pieces arrive", () => {
+  const purchase = createArmorPurchaseHarness(
+    (inventory, _playerId, itemName, amount, attributes) => {
+      const slot = inventory.findIndex((item) => item === null);
+      inventory[slot] = { name: itemName, amount, attributes };
+      return 1;
+    },
+  );
+
+  purchase.sandbox.jj_7j("smoke-player", "set:Simple Domain");
+  assert.equal(purchase.slots.filter(Boolean).length, 4);
+  assert.equal(purchase.coinRemovals, 1);
 });

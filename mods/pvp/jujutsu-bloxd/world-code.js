@@ -5224,10 +5224,46 @@ var jj_37 = (j, e, t) => {
   jj_6y = (j, e) => {
     var t = jjkSets[e];
     if (!t) return !1;
-    var r = !0;
-    for (var a of jjkPieces)
-      r = api.giveItem(j, t.base + " " + a, 1, jj_6w(e, a)) > 0 && r;
-    return r;
+    var r = [];
+    try {
+      for (var a = 0; a < 46; a++) r.push(api.getItemSlot(j, a) || null);
+    } catch (a) {
+      return !1;
+    }
+    var i = !0;
+    for (var o of jjkPieces)
+      try {
+        if (!(api.giveItem(j, t.base + " " + o, 1, jj_6w(e, o)) > 0)) {
+          i = !1;
+          break;
+        }
+      } catch (a) {
+        i = !1;
+        break;
+      }
+    if (i) return !0;
+    for (var n = 0; n < r.length; n++)
+      try {
+        var s = api.getItemSlot(j, n) || null,
+          _ = r[n];
+        if (
+          s && _
+            ? s.name === _.name &&
+              (s.amount || 1) === (_.amount || 1) &&
+              JSON.stringify(s.attributes || {}) ===
+                JSON.stringify(_.attributes || {})
+            : s === _
+        )
+          continue;
+        _
+          ? api.setItemSlot(j, n, _.name, _.amount || 1, _.attributes || {})
+          : api.setItemSlot(j, n, "Air");
+      } catch (a) {
+        try {
+          api.log("JJK armour rollback error: " + a);
+        } catch (a) {}
+      }
+    return !1;
   },
   jj_6z = (j, e) => {
     var t = jjk[e],
