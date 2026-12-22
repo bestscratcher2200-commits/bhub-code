@@ -7,7 +7,7 @@
 1. Build a complete metadata intake from the live scrollable Workshop listings before judging the whole catalog. Record each showcase's stable item ID/slug, title, creator, category, displayed uses (with snapshot date), and canonical URL in `WORKSHOP-INVENTORY.csv`; deduplicate overlaps from sort/filter views.
 2. Intake all showcase references regardless of popularity, then review source one item at a time in descending displayed-use order so the most-used work gets examined first. The user estimates about 1,000 code/mod showcases; verify the final count from the exhausted unique-ID inventory rather than assuming it.
 3. Track inventory rows, reviewed items, and source files as separate counts. Do not treat sitemap chunks, one scroll batch, or README catalog size as the site-wide total.
-4. Screen code before recommending or preserving it. Public visibility does not itself grant permission to republish; retain attribution and permission/license notes, and keep source as a link/review reference unless reuse is allowed.
+4. Treat Workshop uploads as free to reuse for this project per the user's direction. Intake the actual source code, preserve the original showcase URL/creator attribution, then analyze and filter it. Reject code that is harmful, broken, redundant, or not useful; add only useful, safe code to the curated collection. Keep a record of review findings and distinguish source intake from acceptance.
 5. Record whether conclusions come from code inspection, mock tests, or user-reported in-game testing. Never label a mock test as an in-game test.
 6. Keep a pending queue for large or multi-part sources and finish static review before deciding whether to add them to the curated source collection.
 
@@ -15,7 +15,8 @@
 
 - `WORKSHOP-INVENTORY.csv` is seeded with the 64 currently known unique showcases, including a 30-item popularity-listing batch. Thirty rows have use-count snapshots; 23 of that batch showed at least 500 uses. This is an intake seed, not a complete site inventory.
 - Review queue is descending by observed uses: NOT ENOUGH ANIMATIONS!! (2.8k), Spear PvP Kit (2.5k), then the ~1.5k-use showcases. Counts are dated snapshots, not a live ranking.
-- Source links are staged for review; full source should only be retained in the repository when licensing/permission allows. The overall inventory is still far from the user's estimated ~1,000 showcases.
+- Six additional complete code transcriptions are in `workshop-intake/`: Totem, Mace, Orbital Strike Cannon, Shield Debug Mode, Super Pickaxe, and Updated Durability Mod. Four are rejected; two remain pending API/mock validation. More Structures was reviewed but its page fetch output was truncated, so it was not saved or counted.
+- Per the user's direction, intake code for analysis; preserve attribution/links. Only complete saved files count toward the 1,000-code target. Intake records remain separate from accepted mods in `mods/`.
 - Collected showcases: 18 distinct mods with published source; the durability fixed copy is an additional source variant (19 source files total).
 - New code collections: Free.Skins!!!, Ore Alert (Staff Only), and Hunger System, each with setup notes and VM smoke tests.
 - Preliminary queue: More Animals (fixed), a 25-part script. Full source review is pending before any decision to add it.
