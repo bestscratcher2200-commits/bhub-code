@@ -123,7 +123,7 @@ test("startup installs callbacks and scheduler preserves prior tick handler", ()
   );
 });
 
-test("every advertised technique move has data and a dispatcher", () => {
+test("technique, move, and curse configuration tables are coherent", () => {
   const { sandbox } = createWorld();
   for (const [techniqueName, technique] of Object.entries(
     sandbox.jjkTechniques,
@@ -139,6 +139,43 @@ test("every advertised technique move has data and a dispatcher", () => {
         `${techniqueName} move dispatcher: ${move}`,
       );
     }
+  }
+  for (const [move, data] of Object.entries(sandbox.jjkMoves)) {
+    assert.equal(typeof data.item, "string", `${move} item name`);
+    assert.ok(Number.isFinite(data.cost) && data.cost >= 0, `${move} CE cost`);
+    assert.ok(Number.isFinite(data.cd) && data.cd >= 0, `${move} cooldown`);
+  }
+  for (const [grade, curse] of Object.entries(sandbox.jjkCurseTypes)) {
+    assert.ok(curse.hp > 0, `${grade} curse health`);
+    assert.ok(curse.dmg > 0, `${grade} curse damage`);
+    assert.equal(curse.coins.length, 2, `${grade} coin range`);
+    assert.ok(curse.coins[0] <= curse.coins[1], `${grade} coin range order`);
+  }
+  for (const [techniqueName, technique] of Object.entries(
+    sandbox.jjkTechniques,
+  )) {
+    const domainMove = technique.moves.find(
+      (move) => sandbox.jjkMoves[move].domain,
+    );
+    if (domainMove) {
+      assert.equal(
+        sandbox.jj_2g[techniqueName]?.[0],
+        domainMove,
+        `${techniqueName} domain presentation mapping`,
+      );
+    }
+  }
+  for (let index = 1; index < sandbox.jjkGrades.length; index++) {
+    assert.ok(
+      sandbox.jjkGrades[index].pts > sandbox.jjkGrades[index - 1].pts,
+      "grade point thresholds must increase",
+    );
+  }
+  for (const [name, item] of Object.entries({
+    ...sandbox.jjkGear,
+    ...sandbox.jjkSets,
+  })) {
+    assert.ok(Number.isFinite(item.price) && item.price > 0, `${name} price`);
   }
 });
 
