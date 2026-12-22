@@ -4,11 +4,12 @@
 
 ## Collection rules
 
-1. Enumerate Workshop mod showcases in stable batches and record each item in `README.md` with its creator, category, disposition, and canonical Workshop link.
-2. Screen code before recommending it. Prefer useful, maintainable, safe additions; document why items are skipped or need more review.
-3. Add full code only for worthwhile items, preserving creator attribution and permission notes. Do not imply the repository contains every source merely because its showcase is indexed.
-4. Record whether conclusions come from code inspection, mock tests, or user-reported in-game testing. Never label a mock test as an in-game test.
-5. Keep a pending queue for large or multi-part sources and finish the static review before deciding whether to collect them.
+1. Enumerate Workshop mod showcases by scrolling the live listings to exhaustion, using available sort/filter views as overlapping batches. Record each item in `README.md` with its creator, category, disposition, and canonical Workshop link; deduplicate by stable Workshop slug/item ID.
+2. Track cumulative unique showcases screened separately from source files actually collected. Do not treat sitemap chunks, a single rendered scroll batch, or the current catalog size as the site-wide total.
+3. Screen code before recommending it. Prefer useful, maintainable, safe additions; document why items are skipped or need more review.
+4. Add full code only for worthwhile items, preserving creator attribution and permission notes. Do not imply the repository contains every source merely because its showcase is indexed.
+5. Record whether conclusions come from code inspection, mock tests, or user-reported in-game testing. Never label a mock test as an in-game test.
+6. Keep a pending queue for large or multi-part sources and finish the static review before deciding whether to collect them.
 
 ## Current pass
 
@@ -18,6 +19,6 @@
 - Preliminary queue: More Animals (fixed), a 25-part script. Full source review is pending before any decision to add it.
 - Screened out in the latest batch: outdated Free Hyper Rank, unrestricted World Edit, fragile sample Shop, More Capes callback conflicts, high-impact Black Hole Staff, Beacons effect ownership/performance concerns, unconsented player swapping, shapeshift slot overwrite, and the Nether portal/chunk-generation risks.
 
-## Counting limitation
+## Counting method
 
-The public Workshop view does not expose a reliable total or a simple numbered page count in its rendered listings. The site sitemap includes unrelated page types and its fetch chunks are not item counts. Until the Workshop inventory can be enumerated by stable item IDs, do not claim this index is exhaustive or use a guessed total as the measured count.
+The public Workshop view uses scrollable listings rather than a reliable total/numbered-page indicator. Use the live scrollable listings as the inventory source, continue through each batch until exhaustion, and deduplicate overlapping sort/filter results by stable item ID or slug. The site sitemap includes unrelated page types and its fetch chunks are not item counts. Do not call the index exhaustive or report a final total until the scrollable inventory has been exhausted.
