@@ -65,4 +65,4 @@ mods/<category>/<mod>/
 | NULL'S GEAR | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/nulls-gear-m8135) |
 | vampire mod | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/vampire-mod-m8138) |
 
-See [REVIEWS.md](REVIEWS.md) for full review notes and technical evaluations.
+See [REVIEWS.md](REVIEWS.md) for full review notes and technical evaluations. See [WORKSHOP-ROADMAP.md](WORKSHOP-ROADMAP.md) for coverage goals and the current inventory status.
