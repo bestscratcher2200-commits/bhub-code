@@ -46,9 +46,9 @@ mods/<category>/<mod>/
 | [Updated Cats!](mods/mobs/updated-cats/) | RedTurtle | `mobs` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/updated-cats-m6971) |
 | [ULTIMATE Mace Mod](mods/pvp/ultimate-mace-mod/) | lincolnearley | `pvp` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/ultimate-mace-mod-m1999) |
 | [Jujutsu Bloxd](mods/pvp/jujutsu-bloxd/) | Lokopoko / DraugrStudios | `pvp` / `minigames` | In-game confirmed; 15 mock smoke tests pass | [Bloxdhub](https://bloxdhub.com/workshop/jujutsu-bloxd-m6226) |
-| Free.Skins!!! | sir_groxYT | `cosmetic` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/freeskins-m8141) |
-| Ore Alert (Staff Only) | FraseTheDoctor | `admin` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/ore-alert-staff-only-m8140) |
-| Free Hyper Rank | Cannoli | `cosmetic` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) |
+| [Free.Skins!!!](mods/cosmetic/free-skins/) | sir_groxYT | `cosmetic` | Collected; 12 presets; merge callbacks and verify APIs | [Bloxdhub](https://bloxdhub.com/workshop/freeskins-m8141) |
+| [Ore Alert (Staff Only)](mods/admin/ore-alert-staff-only/) | FraseTheDoctor | `admin` | Collected; configure staff names; not an x-ray detector | [Bloxdhub](https://bloxdhub.com/workshop/ore-alert-staff-only-m8140) |
+| Free Hyper Rank | Cannoli | `cosmetic` | Maybe (terms need checking; low feature scope) | [Bloxdhub](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) |
 | ALL THE TITTLES IN BLOXD.IO (V6.00) UPDATE | TechKing531 | `cosmetic` | Skip (Broken top-level variables) | [Bloxdhub](https://bloxdhub.com/workshop/all-the-tittles-in-bloxdio-v600-update-m3562) |
 | 67 mob | ilja_YT | `mobs` | Skip (Empty placeholder) | [Bloxdhub](https://bloxdhub.com/workshop/67-mob-m8027) |
 | Grappling Hook | FraseTheDoctor | `survival` | Skip (Trivial velocity launch) | [Bloxdhub](https://bloxdhub.com/workshop/grappling-hook-m8142) |
