@@ -270,6 +270,46 @@ test("insufficient energy rejects a move without starting its cooldown", () => {
   assert.equal(state.cd.Blue, undefined, "failed cast does not start cooldown");
 });
 
+test("domain move is rejected without consuming energy when terrain is invalid", () => {
+  let heldItem = null;
+  const { sandbox } = createWorld(
+    ["smoke-player"],
+    {},
+    {
+      getHeldItem: () => heldItem,
+      getPlayerFacingInfo: () => ({
+        dir: [0, 0, 1],
+        camPos: [0, 0, 0],
+        right: [1, 0, 0],
+        up: [0, 1, 0],
+      }),
+    },
+  );
+  sandbox.onPlayerBoughtShopItem("smoke-player", "jjksorcerers", "Gojo");
+  const state = sandbox.jjk["smoke-player"];
+  heldItem = {
+    name: sandbox.jjkMoves["Infinite Void"].item,
+    attributes: sandbox.jj_90("Infinite Void", state),
+  };
+  const startingEnergy = state.ce;
+
+  assert.equal(
+    sandbox.onPlayerAttemptAltAction("smoke-player"),
+    "preventAction",
+  );
+  assert.equal(
+    state.ce,
+    startingEnergy,
+    "invalid terrain does not spend energy",
+  );
+  assert.equal(
+    state.cd["Infinite Void"],
+    undefined,
+    "invalid terrain does not start a cooldown",
+  );
+  assert.equal(sandbox.jjkDomains.length, 0);
+});
+
 test("placed meshes are tracked until their expiration and then destroyed", () => {
   const { sandbox, calls } = createWorld(
     [],
