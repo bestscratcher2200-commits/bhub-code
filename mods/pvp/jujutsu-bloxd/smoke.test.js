@@ -201,6 +201,41 @@ test("all move dispatchers tolerate a benign no-target mock world", () => {
   }
 });
 
+test("right-click move callback spends energy and starts its cooldown", () => {
+  let heldItem = null;
+  const { sandbox } = createWorld(
+    ["smoke-player"],
+    {},
+    {
+      getHeldItem: () => heldItem,
+      getPlayerFacingInfo: () => ({
+        dir: [0, 0, 1],
+        camPos: [0, 0, 0],
+        right: [1, 0, 0],
+        up: [0, 1, 0],
+      }),
+      getEntitiesInRect: () => [],
+      raycastForBlock: () => null,
+      getSelectedInventorySlotI: () => 0,
+    },
+  );
+  sandbox.onPlayerBoughtShopItem("smoke-player", "jjksorcerers", "Gojo");
+  const state = sandbox.jjk["smoke-player"];
+  heldItem = {
+    name: sandbox.jjkMoves.Blue.item,
+    attributes: sandbox.jj_90("Blue", state),
+  };
+  const startingEnergy = state.ce;
+
+  assert.equal(
+    sandbox.onPlayerAttemptAltAction("smoke-player"),
+    "preventAction",
+  );
+  assert.ok(state.ce < startingEnergy, "move spends Cursed Energy");
+  assert.ok(state.cd.Blue > sandbox.api.now(), "move cooldown is set");
+  assert.equal(state.moveUses, 1);
+});
+
 test("placed meshes are tracked until their expiration and then destroyed", () => {
   const { sandbox, calls } = createWorld(
     [],
