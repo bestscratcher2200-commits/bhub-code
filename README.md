@@ -96,4 +96,4 @@ mods/<category>/<mod>/
 | ORBITAL-STRIKE CANNON!!! | Lsagon | `pvp` | Pending source/destructive-impact review (988 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/orbital-strike-cannon-m464) |
 | Custom Skin Bundle! | GreatJake | `cosmetic` | Pending code-block/source review (783 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/custom-skin-bundle-m516) |
 
-See [REVIEWS.md](REVIEWS.md) for full review notes and technical evaluations. See [WORKSHOP-ROADMAP.md](WORKSHOP-ROADMAP.md) for coverage goals and the current inventory status.
+See [REVIEWS.md](REVIEWS.md) for full review notes and technical evaluations. See [WORKSHOP-ROADMAP.md](WORKSHOP-ROADMAP.md) for intake/review policy and [WORKSHOP-INVENTORY.csv](WORKSHOP-INVENTORY.csv) for the current deduplicated showcase ledger.
