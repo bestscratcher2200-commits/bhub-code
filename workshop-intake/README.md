@@ -12,6 +12,10 @@ Code captured/transcribed from Workshop `/code` pages for one-by-one static revi
 | [Shield! (debug mode)](https://bloxdhub.com/workshop/shield-debug-mode-the-original-mod-m439) · BlueNoob | 955 | complete | Reject | Tick repeatedly overwrites shield to 15 while held and emits attachments every tick; ineffective/unbounded protection design and no damage prevention. |
 | [Super Pickaxe!](https://bloxdhub.com/workshop/super-pickaxe-m4502) · Shashibo | 822 | complete | Reject | Converts each block break into up to 27 block removals and item drops without region/permission checks; grief/performance risk. |
 | [[UPDATED] Durability Mod](https://bloxdhub.com/workshop/updated-durability-mod-m1890) · lincolnearley | 830 | complete | Promising; tests pending | Broad durability system with durability metadata, break removal and glider wear. Static parse succeeds; callbacks assume string item names/`i.includes`, and tick cadence hard-codes 50 ms. Validate API/event behavior before promotion. |
+| [YT rank + Super Rank](https://bloxdhub.com/workshop/yt-rank-super-rank-m134) · deleted_3526 | 963 | complete | Keep as small template; review pending | Custom chat prefix for one hard-coded player name; writes undeclared global `playerName`; limited scope and easy to adapt, but not a general rank system. |
+| [Guard NPC](https://bloxdhub.com/workshop/guard-npc-m1042) · sansyoshi | 818 | complete | Reject | Hard-coded 55 damage, hostility/chase radius 64 and `onDeathAura` 405; dangerous combat tuning and possible area damage. |
+| [Custom Skin Bundle!](https://bloxdhub.com/workshop/custom-skin-bundle-m516) · GreatJake | 783 | complete | Hold for API validation | Six direct head-skin calls (page says five included code blocks); safe cosmetic purpose, but `Zombie`/`Wizard` capitalization and the page's `myId` setup need verification. |
+| [Effortless Building mod remake](https://bloxdhub.com/workshop/effortless-building-mod-remake-m1968) · mustarddd | 727 | complete | Promising; mock tests pending | Creative-mode gate, 4,000-block volume cap and 50 edits/tick make the bulk tool bounded. Shared global queue and no world-region allowlist still require validation before curation. |
 
 ## Captured source files
 
@@ -21,5 +25,9 @@ Code captured/transcribed from Workshop `/code` pages for one-by-one static revi
 - `shield-debug-mode-m439/world-code.js`
 - `super-pickaxe-m4502/world-code.js`
 - `updated-durability-mod-m1890/world-code.js`
+- `yt-rank-super-rank-m134/world-code.js`
+- `guard-npc-m1042/world-code.js`
+- `custom-skin-bundle-m516/world-code.js`
+- `effortless-building-mod-remake-m1968/world-code.js`
 
 Count only complete saved source files as intake. Listing records, fetched page fragments, and incomplete multi-part sources do not count.
