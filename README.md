@@ -34,6 +34,7 @@ mods/<category>/<mod>/
 | [Realistic Tree Physics! V2](mods/survival/realistic-tree-physics-v2/) | FyreGoose | `survival` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/realistic-tree-physics-v2-m6797) |
 | [Item Frames [UPD]](mods/building/item-frames-upd/) | zachy | `building` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/item-frames-upd-m7640) |
 | [Durability code with mending](mods/survival/durability-code-with-mending/) | EliteEstarProYT | `survival` | Worth collecting (Bugfix in `fixed/`) | [Bloxdhub](https://bloxdhub.com/workshop/durability-code-with-mending-m6398) |
+| [Hunger System](mods/survival/hunger-system/) | GreatJake | `survival` | Collected; food list, decay, starvation effects; merge callbacks | [Bloxdhub](https://bloxdhub.com/workshop/working-hunger-system-m611) |
 | [Crystal PvP Kit](mods/pvp/crystal-pvp-kit/) | friedeggies | `pvp` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/crystal-pvp-kit-m2820) |
 | [Armor HUD](mods/cosmetic/armor-hud/) | Pillagerplayz | `cosmetic` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/armor-hud-m542) |
 | [Long Range Teleporter](mods/survival/long-range-teleporter/) | Crownix | `survival` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/long-range-teleporter-m31) |
