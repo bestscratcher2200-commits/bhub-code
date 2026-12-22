@@ -13,7 +13,7 @@ The world code implements Jujutsu Kaisen-inspired sorcerer techniques, domains a
 
 ## Installation
 
-This is a **World Code** script, not an ordinary code-block snippet. Before installing, replace the `WORLD_ADMINS` names at the top with the trusted account names for your own world; the defaults are the original creators, not your server moderators. Back up the world first, then paste the complete contents of `world-code.js` into the world's World Code editor. Test in a disposable world before using it on a live/public world. It defines many event callbacks and wraps prior callbacks; compatibility with other World Code mods is not guaranteed.
+This is a **World Code** script, not an ordinary code-block snippet. Before installing, replace the `WORLD_ADMINS` names at the top with the trusted account names for your own world; the defaults are the original creators, not your server moderators. Back up the world first, then paste the complete contents of `world-code.js` into the world's World Code editor. It is a large script (about 254 KB formatted), so verify the editor accepts it. Test in a disposable world before using it on a live/public world. It defines many event callbacks and wraps prior callbacks; compatibility with other World Code mods is not guaranteed.
 
 ## Collection and validation notes
 
@@ -35,6 +35,7 @@ The source has **not** been tested in a live Bloxd world. Its original heavily s
 
 - Enables `canAttack` for players on script startup and join. This may override the world's intended PvP configuration and is not visibly restored when the mod is removed.
 - Several abilities modify blocks, including temporary destruction/restoration. Test world protection and restoration behavior carefully.
+- The per-tick systems scan players, mobs, domains, and timed effects and can emit many particles; performance under a busy world has not been benchmarked.
 - The script uses many player, mob, sound, particle, UI, and world APIs; an API mismatch can cause runtime errors.
 - It wraps and replaces a large number of global callbacks. Combining it with other mods may silently break or be broken by callback ordering.
 - No independent security or gameplay balance audit has been completed.
