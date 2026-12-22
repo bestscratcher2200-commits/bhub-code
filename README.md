@@ -1,2 +1,59 @@
-# bhub-code
-something
+# Bloxdhub Code Collection
+
+A curated collection and analysis of verified mods, scripts, and code snippets from the [Bloxdhub Workshop](https://bloxdhub.com/workshop?type=mods).
+
+## Structure
+
+```
+README.md                  what this is, plus a table of every mod: name, creator, category, verdict, link
+REVIEWS.md                 the detailed reviews and notes for all analyzed mods
+mods/<category>/<mod>/
+  world-code.js            the creator's World Code, unchanged (if applicable)
+  code-block-1.js          each code block, unchanged (if applicable)
+  INFO.md                  creator, link, date collected, version, how to install, problems, permission
+  fixed/                   fixed copy and changelog (where bugs in the original were corrected)
+```
+
+### Categories
+
+- `pvp`: Combat kits, explosive weapons, mechanics for player vs player gameplay.
+- `survival`: Survival enhancements, physics, durability systems, and utility tools.
+- `mobs`: Custom AI mobs, pets, animals, and entity behavior additions.
+- `minigames`: Custom game modes, arenas, and interactive game systems.
+- `admin`: Moderation, server management, and inspection utilities.
+- `cosmetic`: Visual effects, sound/music playback, armor HUDs, and NPC skins.
+- `building`: Functional furniture, display fixtures, and construction tools.
+- `other`: Miscellaneous experiments and specialized scripts.
+
+---
+
+## Mod Catalog
+
+| Mod Name | Creator | Category | Verdict | Link |
+| --- | --- | --- | --- | --- |
+| [Realistic Tree Physics! V2](mods/survival/realistic-tree-physics-v2/) | FyreGoose | `survival` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/realistic-tree-physics-v2-m6797) |
+| [Item Frames [UPD]](mods/building/item-frames-upd/) | zachy | `building` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/item-frames-upd-m7640) |
+| [Durability code with mending](mods/survival/durability-code-with-mending/) | EliteEstarProYT | `survival` | Worth collecting (Bugfix in `fixed/`) | [Bloxdhub](https://bloxdhub.com/workshop/durability-code-with-mending-m6398) |
+| [Crystal PvP Kit](mods/pvp/crystal-pvp-kit/) | friedeggies | `pvp` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/crystal-pvp-kit-m2820) |
+| [Armor HUD](mods/cosmetic/armor-hud/) | Pillagerplayz | `cosmetic` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/armor-hud-m542) |
+| [Long Range Teleporter](mods/survival/long-range-teleporter/) | Crownix | `survival` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/long-range-teleporter-m31) |
+| [Turtles!](mods/mobs/turtles/) | RedTurtle | `mobs` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/turtles-m5819) |
+| [Sire's better nukes [UPD V1.2]](mods/pvp/sires-better-nukes-upd-v1-2/) | Sire_XD | `pvp` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/sires-better-nukesupd-v12-m2704) |
+| [Custom Music! Autumn Adventure!](mods/cosmetic/custom-music-autumn-adventure/) | RedTurtle | `cosmetic` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/custom-music-autumn-adventure-m5348) |
+| [All Cosmetics and Characters](mods/cosmetic/all-cosmetics-and-characters/) | Aztec | `cosmetic` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/all-cosmetics-and-characters-m8026) |
+| [orbital strike cannon real](mods/pvp/orbital-strike-cannon-real/) | radhakrishnanj | `pvp` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/orbital-strike-cannon-real-m765) |
+| [Chairs!](mods/building/chairs/) | RedTurtle | `building` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/chairs-m6666) |
+| [Updated Cats!](mods/mobs/updated-cats/) | RedTurtle | `mobs` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/updated-cats-m6971) |
+| [ULTIMATE Mace Mod](mods/pvp/ultimate-mace-mod/) | lincolnearley | `pvp` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/ultimate-mace-mod-m1999) |
+| Jujutsu Bloxd | Lokopoko | `pvp` / `minigames` | Maybe (External links) | [Bloxdhub](https://bloxdhub.com/workshop/jujutsu-bloxd-m6226) |
+| Free.Skins!!! | sir_groxYT | `cosmetic` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/freeskins-m8141) |
+| Ore Alert (Staff Only) | FraseTheDoctor | `admin` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/ore-alert-staff-only-m8140) |
+| Free Hyper Rank | Cannoli | `cosmetic` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) |
+| ALL THE TITTLES IN BLOXD.IO (V6.00) UPDATE | TechKing531 | `cosmetic` | Skip (Broken top-level variables) | [Bloxdhub](https://bloxdhub.com/workshop/all-the-tittles-in-bloxdio-v600-update-m3562) |
+| 67 mob | ilja_YT | `mobs` | Skip (Empty placeholder) | [Bloxdhub](https://bloxdhub.com/workshop/67-mob-m8027) |
+| Grappling Hook | FraseTheDoctor | `survival` | Skip (Trivial velocity launch) | [Bloxdhub](https://bloxdhub.com/workshop/grappling-hook-m8142) |
+| Secret Armors! | _MRAYYAN__ | `survival` | Skip (Basic give-item script) | [Bloxdhub](https://bloxdhub.com/workshop/secret-armors-m7794) |
+| NULL'S GEAR | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/nulls-gear-m8135) |
+| vampire mod | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/vampire-mod-m8138) |
+
+See [REVIEWS.md](REVIEWS.md) for full review notes and technical evaluations.

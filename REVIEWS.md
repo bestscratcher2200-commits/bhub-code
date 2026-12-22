@@ -1,0 +1,60 @@
+# Bloxdhub Code Reviews
+
+Reviewed 2026-12-22 by reading each mod's full published code. **Nothing here has been run in Bloxd.** The reviews themselves contain no mod code. Creators keep ownership of their work ([Bloxdhub terms](https://bloxdhub.com/terms), section 5.2).
+
+To see a mod's code, add `/code` to its workshop address.
+
+### Worth collecting
+
+| Mod | Creator | Category | Why | Watch out for | Permission stated in code |
+| --- | --- | --- | --- | --- | --- |
+| [Realistic Tree Physics! V2](https://bloxdhub.com/workshop/realistic-tree-physics-v2-m6797) | FyreGoose | `survival` | Settings at the top. Keeps existing `tick` and `onPlayerChangeBlock` code working. | Paste it after other mods. Falling trees deal 40 damage to any player they hit. | Yes, with credit |
+| [Item Frames [UPD]](https://bloxdhub.com/workshop/item-frames-upd-m7640) | zachy | `building` | Craftable, saves frames, handles many edge cases. | Minified, so hard to edit. Takes over two paintball items and many callbacks. | None found |
+| [Durability code with mending](https://bloxdhub.com/workshop/durability-code-with-mending-m6398) | EliteEstarProYT | `survival` | Covers many tools, weapons and armour, with a durability bar and XP mending. | Pickaxe bug (fixed copy provided). | None found |
+| [Crystal PvP Kit](https://bloxdhub.com/workshop/crystal-pvp-kit-m2820) | friedeggies | `pvp` | Crystals, anchors and totems in readable code. | Anchors destroy nearby blocks. A respawn point stays after its anchor is destroyed. | None found |
+| [Armor HUD](https://bloxdhub.com/workshop/armor-hud-m542) | Pillagerplayz | `cosmetic` | Very small, does one job. | The sword icon may not update when only the selected slot changes. | None found |
+| [Long Range Teleporter](https://bloxdhub.com/workshop/long-range-teleporter-m31) | Crownix | `survival` | Readable, checks for a safe landing spot. | Says 600 blocks, but the code stops at 480. Every player gets one, with no cooldown. It can miss thin walls. | None found |
+| [Turtles!](https://bloxdhub.com/workshop/turtles-m5819) | RedTurtle | `mobs` | Full custom mob AI with swimming, taming, riding, mob catching, and DB persistence. | Uses 9 mesh entities per turtle. Overrides many interaction and lifecycle events. | None found |
+| [Sire's better nukes [UPD V1.2]](https://bloxdhub.com/workshop/sires-better-nukesupd-v12-m2704) | Sire_XD | `pvp` | 7 nuclear bomb variants with visual craters, radiation fallout, and black hole singularity physics. | Highly destructive terrain destruction; adds persistent radiation zones. | None found |
+| [Custom Music! Autumn Adventure!](https://bloxdhub.com/workshop/custom-music-autumn-adventure-m5348) | RedTurtle | `cosmetic` | 32-beat polyphonic music playback engine using Bloxd sound effects and note frequencies. | Global broadcast sounds heard everywhere in the world. | None found |
+| [All Cosmetics and Characters](https://bloxdhub.com/workshop/all-cosmetics-and-characters-m8026) | Aztec | `cosmetic` | Comprehensive character texture database for spawning NPC avatars via Code Blocks. | Intended to be extracted one character snippet at a time. | None found |
+| [orbital strike cannon real](https://bloxdhub.com/workshop/orbital-strike-cannon-real-m765) | radhakrishnanj | `pvp` | Concentric explosive ring strikes and deep vertical TNT shaft drilling via special arrows. | Blocks all other mob spawns with `onWorldAttemptSpawnMob`. | None found |
+| [Chairs!](https://bloxdhub.com/workshop/chairs-m6666) | RedTurtle | `building` | Working 18-piece swivel office chairs with custom sit, stand, and rolling animations. | High mesh entity count per chair (18 pieces). | None found |
+| [Updated Cats!](https://bloxdhub.com/workshop/updated-cats-m6971) | RedTurtle | `mobs` | Realistic cat behaviors: finding nearby beds, sleeping with body roll animations, and feeding animations. | Requires in-game Cat / Wildcat mob entities. | None found |
+| [ULTIMATE Mace Mod](https://bloxdhub.com/workshop/ultimate-mace-mod-m1999) | lincolnearley | `pvp` | Complete smash-attack mace combat system with fall scaling, bounce dynamics, particle shockwaves, and recipes. | Grants temporary invulnerability during hits. | None found |
+
+### Maybe
+
+| Mod | Creator | Notes | Permission stated in code |
+| --- | --- | --- | --- |
+| [Jujutsu Bloxd](https://bloxdhub.com/workshop/jujutsu-bloxd-m6226) | Lokopoko | Huge cursed technique RPG mod, but code exceeded Bloxdhub limits and is hosted externally (Google Docs / JustPaste.it). | None found |
+| [Free.Skins!!!](https://bloxdhub.com/workshop/freeskins-m8141) | sir_groxYT | Skin menu with 12 presets. The page says code block, but it is World Code. Players already online when the code is loaded are not set up, so choosing a skin will fail until they rejoin. | None found |
+| [Ore Alert (Staff Only)](https://bloxdhub.com/workshop/ore-alert-staff-only-m8140) | FraseTheDoctor | Reports ores mined; it does not detect x-ray. You must edit the staff names first. | None found |
+| [Free Hyper Rank](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) | Cannoli | Changes name and chat tags only. | Creator's own terms apply; read them first |
+
+### Skip
+
+| Mod | Creator | Why |
+| --- | --- | --- |
+| [ALL THE TITTLES IN BLOXD.IO (V6.00) UPDATE](https://bloxdhub.com/workshop/all-the-tittles-in-bloxdio-v600-update-m3562) | TechKing531 | Top-level code references undefined `myId` outside functions, and chat formatting is hardcoded to a specific player name. |
+| [67 mob](https://bloxdhub.com/workshop/67-mob-m8027) | ilja_YT | Non-functional placeholder (`Not`). |
+| [Grappling Hook](https://bloxdhub.com/workshop/grappling-hook-m8142) | FraseTheDoctor | Launches the player where they look. No hook, block check or cooldown. |
+| [Secret Armors!](https://bloxdhub.com/workshop/secret-armors-m7794) | _MRAYYAN__ | Ten `api.giveItem` lines. Useful only as a list of item names. |
+| [NULL'S GEAR](https://bloxdhub.com/workshop/nulls-gear-m8135) | dragonslayer_GOD | Trivial chat trigger (`!die`) that gives pre-enchanted gear. |
+| [vampire mod](https://bloxdhub.com/workshop/vampire-mod-m8138) | dragonslayer_GOD | Basic give item script (`!blood`). |
+
+### Durability pickaxe bug
+
+The pickaxe material list has Moonstone before Gold, but the numbers are in a different order:
+
+| Material | Pickaxe | Axe |
+| --- | --- | --- |
+| Gold | 1561 | 32 |
+| Diamond | 2031 | 1561 |
+| Moonstone | 32 | 2031 |
+
+The axe values look like the intended ones. Moving `"Moonstone"` to just after `"Diamond"` in the pickaxe `materials` list makes the two match.
+
+### Combining mods
+
+Most of these define the same callbacks, such as `onPlayerJoin` or `tick`. If two are pasted together, the later one usually replaces the earlier one, so they need merging. Realistic Tree Physics is the exception for the two callbacks it uses.
