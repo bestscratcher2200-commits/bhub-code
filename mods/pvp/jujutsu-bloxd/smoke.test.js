@@ -133,6 +133,13 @@ test("every advertised technique move has data and a dispatcher", () => {
   }
 });
 
+test("all move dispatchers tolerate a benign no-target mock world", () => {
+  const { sandbox } = createWorld();
+  for (const [move, handler] of Object.entries(sandbox.jj_8q)) {
+    assert.doesNotThrow(() => handler("smoke-player"), move);
+  }
+});
+
 test("placed meshes are tracked until their expiration and then destroyed", () => {
   const { sandbox, calls } = createWorld(
     [],
