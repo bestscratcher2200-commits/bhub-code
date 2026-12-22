@@ -27,7 +27,7 @@ Static review found and fixed three gameplay issues:
 
 The source has been formatted for navigation. It passes Node syntax validation and selected ESLint static checks (undefined names, unreachable code, duplicate object keys, and constant binary expressions).
 
-Mock-world VM smoke tests (`node --test mods/pvp/jujutsu-bloxd/smoke.test.js`) cover script startup, callback installation/chaining, due-tick scheduling, isolation of thrown scheduled tasks, `/jjk` dispatch, rejection of unauthorised admin/summon commands, technique selection, successful/failed Sukuna finger consumption, and rollback/success of cursed-armor purchases. The API proxy is deliberately incomplete: these tests do not verify Bloxd API compatibility or in-game behavior.
+Mock-world VM smoke tests (`node --test mods/pvp/jujutsu-bloxd/smoke.test.js`) cover script startup, callback installation/chaining, due-tick scheduling, isolation of thrown scheduled tasks, metadata/dispatcher coverage for every advertised move, `/jjk` dispatch, rejection of unauthorised admin/summon commands, technique selection, successful/failed Sukuna finger consumption, and rollback/success of cursed-armor purchases. The API proxy is deliberately incomplete: these tests do not verify Bloxd API compatibility or in-game behavior.
 
 The source has **not** been tested in a live Bloxd world. Its original heavily shortened/obfuscated identifiers still make auditing and future maintenance difficult.
 

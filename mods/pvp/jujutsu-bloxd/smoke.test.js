@@ -114,6 +114,25 @@ test("startup installs callbacks and scheduler preserves prior tick handler", ()
   );
 });
 
+test("every advertised technique move has data and a dispatcher", () => {
+  const { sandbox } = createWorld();
+  for (const [techniqueName, technique] of Object.entries(
+    sandbox.jjkTechniques,
+  )) {
+    for (const move of technique.moves) {
+      assert.ok(
+        sandbox.jjkMoves[move],
+        `${techniqueName} move metadata: ${move}`,
+      );
+      assert.equal(
+        typeof sandbox.jj_8q[move],
+        "function",
+        `${techniqueName} move dispatcher: ${move}`,
+      );
+    }
+  }
+});
+
 test("placed meshes are tracked until their expiration and then destroyed", () => {
   const { sandbox, calls } = createWorld(
     [],
