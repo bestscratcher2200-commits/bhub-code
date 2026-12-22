@@ -9,8 +9,17 @@ const test = require("node:test");
 const vm = require("node:vm");
 
 const source = fs.readFileSync(path.join(__dirname, "world-code.js"), "utf8");
+const compactSource = fs.readFileSync(
+  path.join(__dirname, "world-code.compact.js"),
+  "utf8",
+);
 
-function createWorld(playerIds = [], initialGlobals = {}, apiOverrides = {}) {
+function createWorld(
+  playerIds = [],
+  initialGlobals = {},
+  apiOverrides = {},
+  code = source,
+) {
   const calls = [];
   const logs = [];
   const api = new Proxy(
@@ -66,7 +75,7 @@ function createWorld(playerIds = [], initialGlobals = {}, apiOverrides = {}) {
     Infinity,
     NaN,
   };
-  vm.runInNewContext(source, sandbox, {
+  vm.runInNewContext(code, sandbox, {
     filename: "world-code.js",
     timeout: 5000,
   });
@@ -131,6 +140,21 @@ test("every advertised technique move has data and a dispatcher", () => {
       );
     }
   }
+});
+
+test("compact install variant loads with the same techniques and dispatchers", () => {
+  const { sandbox } = createWorld([], {}, {}, compactSource);
+  assert.deepEqual(
+    Object.keys(sandbox.jjkTechniques).sort(),
+    Object.keys(createWorld().sandbox.jjkTechniques).sort(),
+  );
+  for (const technique of Object.values(sandbox.jjkTechniques)) {
+    for (const move of technique.moves) {
+      assert.ok(sandbox.jjkMoves[move], `compact move metadata: ${move}`);
+      assert.equal(typeof sandbox.jj_8q[move], "function");
+    }
+  }
+  assert.doesNotThrow(() => sandbox.tick());
 });
 
 test("all move dispatchers tolerate a benign no-target mock world", () => {

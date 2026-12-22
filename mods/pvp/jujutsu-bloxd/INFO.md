@@ -13,7 +13,7 @@ The world code implements Jujutsu Kaisen-inspired sorcerer techniques, domains a
 
 ## Installation
 
-This is a **World Code** script, not an ordinary code-block snippet. Before installing, replace the `WORLD_ADMINS` names at the top with the trusted account names for your own world; the defaults are the original creators, not your server moderators. Back up the world first, then paste the complete contents of `world-code.js` into the world's World Code editor. It is a large script (about 254 KB formatted), so verify the editor accepts it. Test in a disposable world before using it on a live/public world. It defines many event callbacks and wraps prior callbacks; compatibility with other World Code mods is not guaranteed.
+This is a **World Code** script, not an ordinary code-block snippet. Before installing, replace the `WORLD_ADMINS` names at the top with the trusted account names for your own world; the defaults are the original creators, not your server moderators. Back up the world first, then paste the complete contents of `world-code.js` into the world's World Code editor. It is a large script (about 254 KB formatted), so verify the editor accepts it. `world-code.compact.js` is a whitespace-minified install copy (about 150 KB) for editors with tighter limits; it contains the same corrections and passes the same startup/metadata smoke checks. Test in a disposable world before using it on a live/public world. It defines many event callbacks and wraps prior callbacks; compatibility with other World Code mods is not guaranteed.
 
 ## Collection and validation notes
 
