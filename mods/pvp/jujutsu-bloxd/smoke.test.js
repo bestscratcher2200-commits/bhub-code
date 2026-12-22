@@ -270,6 +270,51 @@ test("insufficient energy rejects a move without starting its cooldown", () => {
   assert.equal(state.cd.Blue, undefined, "failed cast does not start cooldown");
 });
 
+test("domain move creates an intro instance on validated flat terrain", () => {
+  let heldItem = null;
+  const { sandbox } = createWorld(
+    ["smoke-player"],
+    {},
+    {
+      getHeldItem: () => heldItem,
+      getPlayerFacingInfo: () => ({
+        dir: [0, 0, 1],
+        camPos: [0, 0, 0],
+        right: [1, 0, 0],
+        up: [0, 1, 0],
+      }),
+      getBlock: (_x, y) => (y < 0 ? "Stone" : "Air"),
+      getBlockSolidity: (_x, y) => y < 0,
+    },
+  );
+  sandbox.onPlayerBoughtShopItem("smoke-player", "jjksorcerers", "Gojo");
+  const state = sandbox.jjk["smoke-player"];
+  // A domain requires its configured cost after the normal move-cost check.
+  state.maxCe = 300;
+  state.ce = 300;
+  heldItem = {
+    name: sandbox.jjkMoves["Infinite Void"].item,
+    attributes: sandbox.jj_90("Infinite Void", state),
+  };
+
+  assert.equal(
+    sandbox.onPlayerAttemptAltAction("smoke-player"),
+    "preventAction",
+  );
+  assert.equal(sandbox.jjkDomains.length, 1);
+  assert.equal(sandbox.jjkDomains[0].type, "Infinite Void");
+  assert.equal(sandbox.jjkDomains[0].phase, "intro");
+  assert.ok(
+    sandbox.jjkDomains[0].saved.length > 0,
+    "terrain snapshots are recorded",
+  );
+  assert.equal(
+    state.ce,
+    0,
+    "successful domain activation spends all cursed energy",
+  );
+});
+
 test("domain move is rejected without consuming energy when terrain is invalid", () => {
   let heldItem = null;
   const { sandbox } = createWorld(
