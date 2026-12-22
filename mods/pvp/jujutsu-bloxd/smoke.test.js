@@ -155,6 +155,9 @@ test("startup with a player, join callback, and live tick do not throw", () => {
     "non-admin cannot open the admin panel",
   );
   assert.ok(calls.some(([method]) => method === "openShop"));
+  sandbox.onPlayerBoughtShopItem("smoke-player", "jjksorcerers", "Gojo");
+  assert.equal(sandbox.jjk["smoke-player"].tech, "Gojo");
+  assert.ok(calls.some(([method]) => method === "giveItem"));
   assert.equal(
     calls.some(([method]) => method === "attemptSpawnMob"),
     false,

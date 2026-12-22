@@ -45,7 +45,7 @@ mods/<category>/<mod>/
 | [Chairs!](mods/building/chairs/) | RedTurtle | `building` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/chairs-m6666) |
 | [Updated Cats!](mods/mobs/updated-cats/) | RedTurtle | `mobs` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/updated-cats-m6971) |
 | [ULTIMATE Mace Mod](mods/pvp/ultimate-mace-mod/) | lincolnearley | `pvp` | Worth collecting | [Bloxdhub](https://bloxdhub.com/workshop/ultimate-mace-mod-m1999) |
-| [Jujutsu Bloxd](mods/pvp/jujutsu-bloxd/) | Lokopoko / DraugrStudios | `pvp` / `minigames` | Collected; syntax-checked (runtime untested) | [Bloxdhub](https://bloxdhub.com/workshop/jujutsu-bloxd-m6226) |
+| [Jujutsu Bloxd](mods/pvp/jujutsu-bloxd/) | Lokopoko / DraugrStudios | `pvp` / `minigames` | Syntax/static + mock smoke checks pass (runtime untested) | [Bloxdhub](https://bloxdhub.com/workshop/jujutsu-bloxd-m6226) |
 | Free.Skins!!! | sir_groxYT | `cosmetic` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/freeskins-m8141) |
 | Ore Alert (Staff Only) | FraseTheDoctor | `admin` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/ore-alert-staff-only-m8140) |
 | Free Hyper Rank | Cannoli | `cosmetic` | Maybe | [Bloxdhub](https://bloxdhub.com/workshop/free-hyper-rank-check-description-for-this-codes-perks-m7484) |
