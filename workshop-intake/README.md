@@ -15,7 +15,8 @@ Code captured/transcribed from Workshop `/code` pages for one-by-one static revi
 | [YT rank + Super Rank](https://bloxdhub.com/workshop/yt-rank-super-rank-m134) · deleted_3526 | 963 | complete | Keep as small template; review pending | Custom chat prefix for one hard-coded player name; writes undeclared global `playerName`; limited scope and easy to adapt, but not a general rank system. |
 | [Guard NPC](https://bloxdhub.com/workshop/guard-npc-m1042) · sansyoshi | 818 | complete | Reject | Hard-coded 55 damage, hostility/chase radius 64 and `onDeathAura` 405; dangerous combat tuning and possible area damage. |
 | [Custom Skin Bundle!](https://bloxdhub.com/workshop/custom-skin-bundle-m516) · GreatJake | 783 | complete | Hold for API validation | Six direct head-skin calls (page says five included code blocks); safe cosmetic purpose, but `Zombie`/`Wizard` capitalization and the page's `myId` setup need verification. |
-| [Effortless Building mod remake](https://bloxdhub.com/workshop/effortless-building-mod-remake-m1968) · mustarddd | 727 | complete | Promising; mock tests pending | Creative-mode gate, 4,000-block volume cap and 50 edits/tick make the bulk tool bounded. Shared global queue and no world-region allowlist still require validation before curation. |
+| [Effortless Building mod remake](https://bloxdhub.com/workshop/effortless-building-mod-remake-m1968) · mustarddd | 727 | complete | Accepted after VM tests | Creative-mode gate, 4,000-block volume cap and 50 edits/tick make the bulk tool bounded. Shared global queue and no world-region allowlist noted; see curated `mods/` copy and tests. |
+| [Long Range Teleporter](https://bloxdhub.com/workshop/long-range-teleporter-m31) · Crownix | 3.9k | complete | Reject | On join, writes the teleporter item directly into inventory slot 0 whenever the item is absent; can overwrite an unrelated item. No cooldown; repeated 600-block scans on click. |
 
 ## Captured source files
 
@@ -29,5 +30,6 @@ Code captured/transcribed from Workshop `/code` pages for one-by-one static revi
 - `guard-npc-m1042/world-code.js`
 - `custom-skin-bundle-m516/world-code.js`
 - `effortless-building-mod-remake-m1968/world-code.js`
+- `long-range-teleporter-m31/world-code.js`
 
 Count only complete saved source files as intake. Listing records, fetched page fragments, and incomplete multi-part sources do not count.
