@@ -65,5 +65,35 @@ mods/<category>/<mod>/
 | Secret Armors! | _MRAYYAN__ | `survival` | Skip (Basic give-item script) | [Bloxdhub](https://bloxdhub.com/workshop/secret-armors-m7794) |
 | NULL'S GEAR | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/nulls-gear-m8135) |
 | vampire mod | dragonslayer_GOD | `pvp` | Skip (Trivial give-item command) | [Bloxdhub](https://bloxdhub.com/workshop/vampire-mod-m8138) |
+| NOT ENOUGH ANIMATIONS!! | mustarddd | `cosmetic` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/not-enough-animations-m2082) |
+| Spear PvP Kit / Kill Leaderboard / Totem / Wind Charge | friedeggies | `pvp` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/spear-pvp-kitkill-leaderboardtotem-and-wind-charge-m174) |
+| Mega Admin Commands | Vv_FIREKIK_vV | `admin` | Pending permission/safety review | [Bloxdhub](https://bloxdhub.com/workshop/mega-admin-commands-m2703) |
+| More structures — villages and nether portals | VeryNowZ | `survival` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/more-structures-villages-and-nether-portals-m3115) |
+| Custome Shop section | Levelbloxd_ | `admin` / `other` | Pending payment/security review | [Bloxdhub](https://bloxdhub.com/workshop/custome-shop-section-aesthetic-feature-item-donation-player--m1159) |
+| Totem of Undyng in Bloxd!! | BloxdRickYT | `survival` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/totem-of-undyng-in-bloxd-m164) |
+| Different aura | chel_l_avatar | `cosmetic` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/different-aura-m8139) |
+| Faster Moonstone Orbs | Poalcha86 | `survival` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/faster-moonstone-orbs-m8137) |
+| cool sets and tools | vinzent | `pvp` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/cool-sets-and-tools-m2548) |
+| Super Pickaxe! | Shashibo | `survival` | Pending terrain-impact review | [Bloxdhub](https://bloxdhub.com/workshop/super-pickaxe-m4502) |
+| [UPDATED] Durability Mod | lincolnearley | `survival` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/updated-durability-mod-m1890) |
+| Take the L Emote | ThatOneKidYa | `cosmetic` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/take-the-l-emote-m8136) |
+| Ultimate Admin Commands [UPD] | FuzzyBadger847092 | `admin` | Pending permission/safety review | [Bloxdhub](https://bloxdhub.com/workshop/ultimate-admin-commands-upd-m671) |
+| Shield! (debug mode) (the original mod!) | BlueNoob | `pvp` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/shield-debug-mode-the-original-mod-m439) |
+| Mace | friedeggies | `pvp` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/mace-m101) |
+| Quest Giving NPCs! | GreatJake | `minigames` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/quest-giving-npcs-m1606) |
+| Lucky Mod | SLRMiko | `pvp` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/lucky-mod-m8134) |
+| Wither | Planterus | `mobs` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/m3282) |
+| World Edit - Terrain Paintbrush and Smoothbrush | Lsagon | `building` | Skip (unrestricted block editing; no evident role gate or bounds in source) | [Bloxdhub](https://bloxdhub.com/workshop/world-edit-terrain-paintbrush-and-smoothbrush-m297) |
+| YT rank + Super Rank | deleted_3526 | `cosmetic` | Pending source/permission review | [Bloxdhub](https://bloxdhub.com/workshop/yt-rank-super-rank-m134) |
+| The best Npc [UPDATE] | ONIMARU | `mobs` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/the-best-npc-update-m8133) |
+| Ender Pearl Stasis Chamber | friedeggies | `survival` | Skip (anyone can trigger the chamber and teleport its owner; no cleanup on owner leave) | [Bloxdhub](https://bloxdhub.com/workshop/ender-pearl-stasis-chamber-o-m4402) |
+| Durability SMP code Guide!!! | ItzBiury | `survival` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/durability-smp-code-guide-m2582) |
+| Toxic Matter | Exo_the_mango | `survival` | Pending terrain-impact review | [Bloxdhub](https://bloxdhub.com/workshop/toxic-matter-m8132) |
+| Guard NPC | sansyoshi | `mobs` / `admin` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/guard-npc-m1042) |
+| REDSTONE | lincolnearley | `building` | Pending source review | [Bloxdhub](https://bloxdhub.com/workshop/redstone-m764) |
+| Effortless Building mod remake | mustarddd | `building` | Pending terrain-impact review | [Bloxdhub](https://bloxdhub.com/workshop/effortless-building-mod-remake-m1968) |
+| Better Survival | CaptainAlexblox | `survival` | Skip (description indicates a bundle of existing mods already cataloged) | [Bloxdhub](https://bloxdhub.com/workshop/better-survival-m8131) |
+| ORBITAL-STRIKE CANNON!!! | Lsagon | `pvp` | Pending source/destructive-impact review | [Bloxdhub](https://bloxdhub.com/workshop/orbital-strike-cannon-m464) |
+| Custom Skin Bundle! | GreatJake | `cosmetic` | Pending code-block/source review | [Bloxdhub](https://bloxdhub.com/workshop/custom-skin-bundle-m516) |
 
 See [REVIEWS.md](REVIEWS.md) for full review notes and technical evaluations. See [WORKSHOP-ROADMAP.md](WORKSHOP-ROADMAP.md) for coverage goals and the current inventory status.

@@ -13,7 +13,7 @@
 
 ## Current pass
 
-- Catalog entries: 34 (see `README.md`). This is a curated partial index, not site-wide coverage.
+- Catalog entries: 64 (see `README.md`), including 30 records added from the latest popular-listing batch. This is a curated partial index, not site-wide coverage; the 27 marked pending still need source review.
 - Collected showcases: 18 distinct mods with published source; the durability fixed copy is an additional source variant (19 source files total).
 - New code collections: Free.Skins!!!, Ore Alert (Staff Only), and Hunger System, each with setup notes and VM smoke tests.
 - Preliminary queue: More Animals (fixed), a 25-part script. Full source review is pending before any decision to add it.
