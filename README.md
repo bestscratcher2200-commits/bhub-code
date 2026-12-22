@@ -91,7 +91,7 @@ mods/<category>/<mod>/
 | Toxic Matter | Exo_the_mango | `survival` | Deprioritized (1 use in listing snapshot; below popularity cutoff) | [Bloxdhub](https://bloxdhub.com/workshop/toxic-matter-m8132) |
 | Guard NPC | sansyoshi | `mobs` / `admin` | Pending source review (818 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/guard-npc-m1042) |
 | REDSTONE | lincolnearley | `building` | Pending source review (690 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/redstone-m764) |
-| Effortless Building mod remake | mustarddd | `building` | Pending terrain-impact review (727 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/effortless-building-mod-remake-m1968) |
+| [Effortless Building mod remake](mods/building/effortless-building-mod-remake/) | mustarddd | `building` | Collected with 4,000-block cap, creative gate, and VM tests; region permissions still need world-owner review (727 uses, snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/effortless-building-mod-remake-m1968) |
 | Better Survival | CaptainAlexblox | `survival` | Deprioritized (1 use in listing snapshot; bundle duplicates existing mods) | [Bloxdhub](https://bloxdhub.com/workshop/better-survival-m8131) |
 | ORBITAL-STRIKE CANNON!!! | Lsagon | `pvp` | Pending source/destructive-impact review (988 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/orbital-strike-cannon-m464) |
 | Custom Skin Bundle! | GreatJake | `cosmetic` | Pending code-block/source review (783 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/custom-skin-bundle-m516) |
