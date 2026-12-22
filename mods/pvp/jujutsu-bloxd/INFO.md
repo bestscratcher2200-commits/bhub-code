@@ -17,10 +17,11 @@ This is a **World Code** script, not an ordinary code-block snippet. Back up the
 
 ## Collection and validation notes
 
-The original was collected from 24 externally hosted chunks and assembled here. During assembly, several transcription/syntax defects were corrected (invalid `try` statements embedded in expression sequences and a malformed string expression). `world-code.js` passes Node's JavaScript syntax parser. This only verifies syntax; Bloxd API compatibility and in-game behavior have **not** been tested. The source is heavily minified, so auditing and future maintenance are difficult.
+The original was collected from 24 externally hosted chunks and assembled here. Assembly defects were corrected (invalid `try` statements embedded in expression sequences and a malformed string expression). A static review also found and fixed a scheduler name collision that made queued callbacks unusable; scheduled callbacks now fail independently and are logged rather than aborting the queue. The source has been formatted for navigation. It passes Node syntax validation and selected ESLint static checks (undefined names, unreachable code, duplicate object keys, and constant binary expressions). These checks do not verify Bloxd API compatibility or game behavior; those have **not** been tested. The original's heavily shortened/obfuscated identifiers still make auditing and future maintenance difficult.
 
 ## Risks / limitations
 
+- Enables `canAttack` for players on script startup and join. This may override the world's intended PvP configuration and is not visibly restored when the mod is removed.
 - Several abilities modify blocks, including temporary destruction/restoration. Test world protection and restoration behavior carefully.
 - The script uses many player, mob, sound, particle, UI, and world APIs; an API mismatch can cause runtime errors.
 - It wraps and replaces a large number of global callbacks. Combining it with other mods may silently break or be broken by callback ordering.
