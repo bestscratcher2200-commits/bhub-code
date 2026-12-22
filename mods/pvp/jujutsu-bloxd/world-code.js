@@ -2874,10 +2874,16 @@ var jj_37 = (j, e, t) => {
         );
       var r = jj_4v(j);
       if (null !== r) {
+        if ((t.fingers || 0) >= jjkMaxFingers) {
+          jj_4s(j, r);
+          return !0;
+        }
+        var removed = !1;
         try {
           api.setItemSlot(j, r, "Air");
+          removed = !0;
         } catch (j) {}
-        jj_4s(j, r);
+        removed && jj_4s(j, r);
       }
       return !0;
     }

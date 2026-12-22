@@ -10,13 +10,14 @@ const vm = require("node:vm");
 
 const source = fs.readFileSync(path.join(__dirname, "world-code.js"), "utf8");
 
-function createWorld(playerIds = [], initialGlobals = {}) {
+function createWorld(playerIds = [], initialGlobals = {}, apiOverrides = {}) {
   const calls = [];
   const logs = [];
   const api = new Proxy(
     {},
     {
       get(_target, method) {
+        if (Object.hasOwn(apiOverrides, method)) return apiOverrides[method];
         return (...args) => {
           calls.push([method, args]);
           if (method === "getPlayerIds") return playerIds;
@@ -77,7 +78,6 @@ test("startup installs callbacks and scheduler preserves prior tick handler", ()
   const { sandbox, logs } = createWorld([], {
     tick: () => previousTickCalls++,
   });
-  const chained = sandbox;
 
   for (const callback of [
     "tick",
@@ -89,21 +89,21 @@ test("startup installs callbacks and scheduler preserves prior tick handler", ()
     "onPlayerDamagingMob",
     "onMobDamagingPlayer",
   ]) {
-    assert.equal(typeof chained[callback], "function", `${callback} installed`);
+    assert.equal(typeof sandbox[callback], "function", `${callback} installed`);
   }
 
   let delayedTaskCalls = 0;
-  chained.jj_16(1, () => delayedTaskCalls++);
-  chained.tick();
+  sandbox.jj_16(1, () => delayedTaskCalls++);
+  sandbox.tick();
   assert.equal(previousTickCalls, 1, "previous tick handler is preserved");
   assert.equal(delayedTaskCalls, 1, "scheduled task runs on its due tick");
 
   let followingTaskCalls = 0;
-  chained.jj_16(0, () => {
+  sandbox.jj_16(0, () => {
     throw new Error("expected test failure");
   });
-  chained.jj_16(0, () => followingTaskCalls++);
-  chained.tick();
+  sandbox.jj_16(0, () => followingTaskCalls++);
+  sandbox.tick();
   assert.equal(
     followingTaskCalls,
     1,
@@ -127,4 +127,72 @@ test("startup with a player, join callback, and live tick do not throw", () => {
   );
   assert.ok(calls.some(([method]) => method === "setEveryoneSettingForPlayer"));
   assert.ok(calls.some(([method]) => method === "sendMessage"));
+});
+
+function fakeFinger() {
+  return {
+    name: "Bone",
+    attributes: { customAttributes: { jjkFinger: true } },
+  };
+}
+
+test("a capped finger stack is not removed when consumption is rejected", () => {
+  let removedItems = 0;
+  const finger = fakeFinger();
+  const { sandbox } = createWorld(
+    ["smoke-player"],
+    {},
+    {
+      getHeldItem: () => finger,
+      getItemSlot: () => finger,
+      setItemSlot: () => removedItems++,
+    },
+  );
+  const state = sandbox.jj_15("smoke-player");
+  state.tech = "Gojo";
+  state.fingers = sandbox.jjkMaxFingers;
+
+  assert.equal(sandbox.jj_4w("smoke-player"), true);
+  assert.equal(removedItems, 0, "item is retained at the finger cap");
+  assert.equal(state.fingers, sandbox.jjkMaxFingers);
+});
+
+test("a valid finger is removed and consumed for a sorcerer", () => {
+  let removedItems = 0;
+  const finger = fakeFinger();
+  const { sandbox } = createWorld(
+    ["smoke-player"],
+    {},
+    {
+      getHeldItem: () => finger,
+      getItemSlot: () => finger,
+      setItemSlot: () => removedItems++,
+    },
+  );
+  const state = sandbox.jj_15("smoke-player");
+  state.tech = "Gojo";
+
+  assert.equal(sandbox.jj_4w("smoke-player"), true);
+  assert.equal(removedItems, 1);
+  assert.equal(state.fingers, 1);
+});
+
+test("a failed inventory removal does not grant finger effects", () => {
+  const finger = fakeFinger();
+  const { sandbox } = createWorld(
+    ["smoke-player"],
+    {},
+    {
+      getHeldItem: () => finger,
+      getItemSlot: () => finger,
+      setItemSlot: () => {
+        throw new Error("mock inventory failure");
+      },
+    },
+  );
+  const state = sandbox.jj_15("smoke-player");
+  state.tech = "Gojo";
+
+  assert.equal(sandbox.jj_4w("smoke-player"), true);
+  assert.equal(state.fingers, 0, "failed removal must not grant progression");
 });
