@@ -21,7 +21,7 @@ The original was collected from 24 externally hosted chunks and assembled here. 
 
 Static review found and fixed three gameplay issues:
 
-- A scheduler name collision made queued callbacks unusable. Scheduled callbacks now fail independently and are logged rather than aborting the queue.
+- Identifier collisions broke both the scheduled-callback queue and placed-mesh cleanup: one name was used for a queue and its drain function, and another was used for both a mesh list and its cleanup function. These now use distinct queue/list state and functions. Scheduled callbacks also fail independently and are logged rather than aborting the queue.
 - Trying to consume a Sukuna finger at the configured cap removed the item despite rejecting the effect. The cap check now retains the item, and failed inventory removal no longer grants progression effects.
 - If a four-piece cursed-armor grant fails partway through, the grant now rolls back the earlier pieces to avoid free partial sets.
 

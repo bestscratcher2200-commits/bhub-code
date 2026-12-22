@@ -1492,7 +1492,7 @@ var jj_18 = (j) => {
       a = api.createPlacedMesh(j, e, t[0], t[1], t[2]);
     } catch (j) {}
     return a
-      ? (jj_21.push({ id: a, until: api.now() + 1e3 * (r || 30) }), a)
+      ? (jjkPlacedMeshes.push({ id: a, until: api.now() + 1e3 * (r || 30) }), a)
       : null;
   },
   jj_1z = (j, e) => {
@@ -1505,12 +1505,13 @@ var jj_18 = (j) => {
       api.destroyPlacedMesh(j);
     } catch (j) {}
   },
-  jj_21 = [],
+  jjkPlacedMeshes = [],
   jj_21 = (j, e) => {
-    if (jj_21.length && (e || jjkTickN % 20 == 0)) {
+    if (jjkPlacedMeshes.length && (e || jjkTickN % 20 == 0)) {
       var t = [];
-      for (var r of jj_21) !e && j < r.until ? t.push(r) : jj_20(r.id);
-      jj_21 = t;
+      for (var r of jjkPlacedMeshes)
+        !e && j < r.until ? t.push(r) : jj_20(r.id);
+      jjkPlacedMeshes = t;
     }
   },
   jj_22 = (j, e, t, r) =>

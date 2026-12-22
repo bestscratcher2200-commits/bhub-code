@@ -114,6 +114,34 @@ test("startup installs callbacks and scheduler preserves prior tick handler", ()
   );
 });
 
+test("placed meshes are tracked until their expiration and then destroyed", () => {
+  const { sandbox, calls } = createWorld(
+    [],
+    {},
+    {
+      createPlacedMesh: () => "mock-mesh-id",
+    },
+  );
+
+  assert.equal(sandbox.jj_1y("Box", {}, [0, 0, 0], 10), "mock-mesh-id");
+  assert.equal(sandbox.jjkPlacedMeshes.length, 1);
+  sandbox.jj_21(5000, false);
+  assert.equal(
+    sandbox.jjkPlacedMeshes.length,
+    1,
+    "mesh remains before expiration",
+  );
+  sandbox.jj_21(11000, true);
+  assert.equal(sandbox.jjkPlacedMeshes.length, 0);
+  assert.equal(
+    calls.filter(
+      ([method, args]) =>
+        method === "destroyPlacedMesh" && args[0] === "mock-mesh-id",
+    ).length,
+    1,
+  );
+});
+
 test("startup with a player, join callback, and live tick do not throw", () => {
   const { sandbox, calls } = createWorld(["smoke-player"]);
   assert.doesNotThrow(() => sandbox.onPlayerJoin("smoke-player"));
