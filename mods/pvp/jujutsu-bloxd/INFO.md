@@ -25,7 +25,7 @@ Static review found and fixed three gameplay issues:
 - Trying to consume a Sukuna finger at the configured cap removed the item despite rejecting the effect. The cap check now retains the item, and failed inventory removal no longer grants progression effects.
 - If a four-piece cursed-armor grant fails partway through, the grant now rolls back the earlier pieces to avoid free partial sets.
 
-The source has been formatted for navigation. It passes Node syntax validation and selected ESLint static checks (undefined names, unreachable code, duplicate object keys, and constant binary expressions).
+The source has been formatted for navigation. The compact copy was checked to have the same JavaScript AST as the formatted source. The files pass Node syntax validation and the readable source passes selected ESLint static checks (undefined names, unreachable code, duplicate object keys, and constant binary expressions).
 
 Mock-world VM smoke tests (`node --test mods/pvp/jujutsu-bloxd/smoke.test.js`) cover script startup, callback installation/chaining, due-tick scheduling, isolation of thrown scheduled tasks, metadata/dispatcher coverage for every advertised move, no-target calls through every dispatcher, `/jjk` dispatch, rejection of unauthorised admin/summon commands, technique selection, successful/failed Sukuna finger consumption, and rollback/success of cursed-armor purchases. The API proxy is deliberately incomplete: these tests do not verify Bloxd API compatibility or in-game behavior.
 
