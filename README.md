@@ -82,12 +82,12 @@ mods/<category>/<mod>/
 | Mace | friedeggies | `pvp` | Skip (fixed bonus damage based on fractional height, not a fall; resets attacker velocity to 20 and emits 100 particles/hit) | [Bloxdhub](https://bloxdhub.com/workshop/mace-m101) |
 | Quest Giving NPCs! | GreatJake | `minigames` | Skip (recurring per-player NPC group spawns have no global population cap) | [Bloxdhub](https://bloxdhub.com/workshop/quest-giving-npcs-m1606) |
 | Lucky Mod | SLRMiko | `pvp` | Deprioritized (0 uses in listing snapshot; below popularity cutoff) | [Bloxdhub](https://bloxdhub.com/workshop/lucky-mod-m8134) |
-| Wither | Planterus | `mobs` | Pending source review (653 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/m3282) |
+| Wither | Planterus | `mobs` | Skip (summonable by any player; high-frequency AI/mesh work, RPG/launcher attacks and oversized guaranteed rewards; comments report variant failures; 653 uses snapshot 2026-12-23) | [Bloxdhub](https://bloxdhub.com/workshop/m3282) |
 | World Edit - Terrain Paintbrush and Smoothbrush | Lsagon | `building` | Skip (unrestricted block editing; no evident role gate or bounds in source) (681 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/world-edit-terrain-paintbrush-and-smoothbrush-m297) |
 | YT rank + Super Rank | deleted_3526 | `cosmetic` | Under review: safe chat prefix for one hard-coded name; undeclared global and limited scope | [Bloxdhub](https://bloxdhub.com/workshop/yt-rank-super-rank-m134) |
 | The best Npc [UPDATE] | ONIMARU | `mobs` | Deprioritized (9 uses in listing snapshot; below popularity cutoff) | [Bloxdhub](https://bloxdhub.com/workshop/the-best-npc-update-m8133) |
 | Ender Pearl Stasis Chamber | friedeggies | `survival` | Skip (anyone can trigger the chamber and teleport its owner; no cleanup on owner leave) (562 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/ender-pearl-stasis-chamber-o-m4402) |
-| Durability SMP code Guide!!! | ItzBiury | `survival` | Pending source review (780 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/durability-smp-code-guide-m2582) |
+| Durability SMP code Guide!!! | ItzBiury | `survival` | Under review: durability HUD bug reported; fragile callback assumptions and hidden chest persistence need isolation (780 uses snapshot 2026-12-23) | [Bloxdhub](https://bloxdhub.com/workshop/durability-smp-code-guide-m2582) |
 | Toxic Matter | Exo_the_mango | `survival` | Deprioritized (1 use in listing snapshot; below popularity cutoff) | [Bloxdhub](https://bloxdhub.com/workshop/toxic-matter-m8132) |
 | Guard NPC | sansyoshi | `mobs` / `admin` | Skip (55 damage, 64-block hostility radii and `onDeathAura` 405) | [Bloxdhub](https://bloxdhub.com/workshop/guard-npc-m1042) |
 | REDSTONE | lincolnearley | `building` | Pending source review (690 uses, listing snapshot 2026-12-22) | [Bloxdhub](https://bloxdhub.com/workshop/redstone-m764) |

@@ -38,4 +38,9 @@ Code captured/transcribed from Workshop `/code` pages for one-by-one static revi
 - `planes-mod-m1001/world-code.js`
 - `ultimate-mace-mod-m1999/world-code.js`
 
+## Reviewed but not counted as source-file intake
+
+- [Wither](https://bloxdhub.com/workshop/m3282) · Planterus · 653 uses (2026-12-23): full four-chunk source inspected but not copied. Any player can summon by building the trigger; it performs frequent AI/mesh updates, attacks with RPG/launcher projectiles, and guarantees large drops plus 25,000 aura. Public comments report the alternate variants fail. Rejected for unbounded summon/reward/performance/API risk.
+- [Durability SMP code Guide!!!](https://bloxdhub.com/workshop/durability-smp-code-guide-m2582) · ItzBiury · 780 uses (2026-12-23): complete two-chunk source inspected but not copied. Bundles durability, totem and hidden chest persistence; callback parameter assumptions, direct attribute dereferences, and shared storage at y=-9999 need isolation. A user comment reports the durability HUD fails with spectral armor. Hold for targeted tests.
+
 Count only complete saved source files as intake. Listing records, fetched page fragments, and incomplete multi-part sources do not count.

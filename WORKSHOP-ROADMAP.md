@@ -13,11 +13,11 @@
 
 ## Current pass
 
-- `WORKSHOP-INVENTORY.csv` is seeded with the 64 currently known unique showcases, including a 30-item popularity-listing batch. Thirty rows have use-count snapshots; 23 of that batch showed at least 500 uses. This is an intake seed, not a complete site inventory.
-- Review queue is descending by observed uses: NOT ENOUGH ANIMATIONS!! (2.8k), Spear PvP Kit (2.5k), then the ~1.5k-use showcases. Counts are dated snapshots, not a live ranking.
+- `WORKSHOP-INVENTORY.csv` contains 65 currently known unique showcases, including a 30-item popularity-listing batch. Thirty rows have use-count snapshots; 23 of that batch showed at least 500 uses. This is still only a partial inventory.
+- Continue the open review queue in descending dated uses: Mega Admin Commands and Totem (about 1.5k each), cool sets and tools (1.2k), YT rank + Super Rank (963), Ultimate Mace regression (870, already collected), Custom Skin Bundle (783), Durability SMP guide (780), Ultimate Admin Commands (771), then REDSTONE (690). NOT ENOUGH ANIMATIONS!! was accepted; Spear PvP Kit was rejected. Counts are dated snapshots, not a live ranking.
 - Fourteen complete code transcriptions are in `workshop-intake/`; Effortless Building and NOT ENOUGH ANIMATIONS!! have also been promoted to `mods/` after three VM tests each. Five other captures remain pending API/mock review; seven are rejected. Two large sources were reviewed and rejected without source files, and More Structures fetch output was truncated.
 - Per the user's direction, intake code for analysis; preserve attribution/links. Only complete saved files count toward the 1,000-code target. Intake records remain separate from accepted mods in `mods/`.
-- Collected showcases: 18 distinct mods with published source; the durability fixed copy is an additional source variant (19 source files total).
+- Curated collection: 20 distinct showcase sources (21 files including the fixed durability variant). The 14 intake transcriptions are tracked separately; two accepted items have review copies there.
 - New code collections: Free.Skins!!!, Ore Alert (Staff Only), and Hunger System, each with setup notes and VM smoke tests.
 - Preliminary queue: More Animals (fixed), a 25-part script. Full source review is pending before any decision to add it.
 - Screened out in the latest batch: outdated Free Hyper Rank, unrestricted World Edit, fragile sample Shop, More Capes callback conflicts, high-impact Black Hole Staff, Beacons effect ownership/performance concerns, unconsented player swapping, shapeshift slot overwrite, and the Nether portal/chunk-generation risks.
