@@ -1,6 +1,6 @@
 # Bloxdhub Workshop coverage roadmap
 
-**Goal:** intake and review source code from Bloxdhub Workshop mod/code showcases one by one; reject bad entries and keep useful ones. The user estimates around 1,000 showcase codes. The metadata ledger currently has 65 entries. Separately, the curated `mods/` tree has 20 distinct showcase sources (21 files including a fixed variant), and `workshop-intake/` has 14 complete source transcriptions (35 files across both areas, including two accepted showcases' review copies).
+**Goal:** intake and review source code from Bloxdhub Workshop mod/code showcases one by one; reject bad entries and keep useful ones. The user estimates around 1,000 showcase codes. The metadata ledger currently has 68 unique entries. Separately, the curated `mods/` tree has 20 distinct showcase sources (21 files including a fixed variant), and 14 previously reviewed source transcriptions remain in their legacy folders.
 
 ## Collection rules
 
@@ -13,8 +13,8 @@
 
 ## Current pass
 
-- `WORKSHOP-INVENTORY.csv` contains 65 currently known unique showcases, including a 30-item popularity-listing batch. Thirty rows have use-count snapshots; 23 of that batch showed at least 500 uses. This is still only a partial inventory.
-- Current phase is bulk source intake, not further analysis. `workshop-intake/untested-codes/INVENTORY.csv` is the raw-drop ledger; it currently has zero captured rows. Previously analyzed/collected items remain in their existing folders and are not reclassified as untested.
+- `WORKSHOP-INVENTORY.csv` contains 68 unique showcase records; it remains a partial inventory, not a complete enumeration.
+- `workshop-intake/untested-codes/INVENTORY.csv` has 60 unique records: 28 are explicitly labeled as copies of previously screened sources, while 32 are labeled as fresh page captures. These are ledger labels, not a verified count of distinct, complete, eligible captures; verify source/page completeness and the approximately 50-use threshold before counting toward the user's batch target. The recent reconciliation removed seven unsupported fresh-complete claims.
 - Once raw intake is complete, resume analysis by displayed-use order. The next known review queue begins with Mega Admin Commands and Totem (~1.5k each), then cool sets and tools (1.2k), YT rank + Super Rank (963), and remaining pending entries. Counts are dated snapshots, not a live ranking.
 - Fourteen complete code transcriptions are in `workshop-intake/`; Effortless Building and NOT ENOUGH ANIMATIONS!! have also been promoted to `mods/` after three VM tests each. Five other captures remain pending API/mock review; seven are rejected. Two large sources were reviewed and rejected without source files, and More Structures fetch output was truncated.
 - Per the user's direction, intake code for analysis; preserve attribution/links. Only complete saved files count toward the 1,000-code target. Intake records remain separate from accepted mods in `mods/`.

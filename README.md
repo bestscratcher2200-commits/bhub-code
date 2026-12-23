@@ -99,5 +99,6 @@ mods/<category>/<mod>/
 | Custom Skin Bundle! | GreatJake | `cosmetic` | Under review: page provides six head-skin calls but claims five code blocks; casing/API setup need validation | [Bloxdhub](https://bloxdhub.com/workshop/custom-skin-bundle-m516) |
 | Planes Mod | Lokopoko | `items` / `weapon` | Skip (source never activates/assigns a plane; contains unbounded Nuke damage, 200 impulse and disables fall damage; 692 uses snapshot 2026-12-23) | [Bloxdhub](https://bloxdhub.com/workshop/planes-mod-m1001) |
 | [ULTIMATE Mace Mod](mods/pvp/ultimate-mace-mod/) | lincolnearley | `pvp` | Existing collected v1.21 source rechecked; max 500 damage and temporary invincibility merit balance/API regression tests (870 uses snapshot 2026-12-23) | [Bloxdhub](https://bloxdhub.com/workshop/ultimate-mace-mod-m1999) |
+| Special Admin Commands \| Bloxd.io World Code😍 | RBee_ | `admin` | Untested raw dump in `workshop-intake/untested-codes/special-admin-commands-bloxdio-world-code-m4955/`; analysis deferred | [Bloxdhub](https://bloxdhub.com/workshop/special-admin-commands-bloxdio-world-code-m4955) |
 
 See [REVIEWS.md](REVIEWS.md) for full review notes and technical evaluations. See [WORKSHOP-ROADMAP.md](WORKSHOP-ROADMAP.md) for intake/review policy and [WORKSHOP-INVENTORY.csv](WORKSHOP-INVENTORY.csv) for the current deduplicated showcase ledger.
