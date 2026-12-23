@@ -1,6 +1,6 @@
 # Bloxdhub Workshop coverage roadmap
 
-**Goal:** intake and review source code from Bloxdhub Workshop mod/code showcases one by one; reject bad entries and keep useful ones. The user estimates around 1,000 showcase codes. The metadata ledger currently has 64 entries. Separately, the curated `mods/` tree has 20 distinct showcase sources (21 files including a fixed variant), and `workshop-intake/` has 12 complete source transcriptions (33 files across both areas, including two accepted showcases' review copies).
+**Goal:** intake and review source code from Bloxdhub Workshop mod/code showcases one by one; reject bad entries and keep useful ones. The user estimates around 1,000 showcase codes. The metadata ledger currently has 65 entries. Separately, the curated `mods/` tree has 20 distinct showcase sources (21 files including a fixed variant), and `workshop-intake/` has 14 complete source transcriptions (35 files across both areas, including two accepted showcases' review copies).
 
 ## Collection rules
 
@@ -15,7 +15,7 @@
 
 - `WORKSHOP-INVENTORY.csv` is seeded with the 64 currently known unique showcases, including a 30-item popularity-listing batch. Thirty rows have use-count snapshots; 23 of that batch showed at least 500 uses. This is an intake seed, not a complete site inventory.
 - Review queue is descending by observed uses: NOT ENOUGH ANIMATIONS!! (2.8k), Spear PvP Kit (2.5k), then the ~1.5k-use showcases. Counts are dated snapshots, not a live ranking.
-- Twelve complete code transcriptions are in `workshop-intake/`; Effortless Building and NOT ENOUGH ANIMATIONS!! have also been promoted to `mods/` after three VM tests each. Four other captures remain pending API/mock review; six are rejected. Two large sources were reviewed and rejected without source files, and More Structures fetch output was truncated.
+- Fourteen complete code transcriptions are in `workshop-intake/`; Effortless Building and NOT ENOUGH ANIMATIONS!! have also been promoted to `mods/` after three VM tests each. Five other captures remain pending API/mock review; seven are rejected. Two large sources were reviewed and rejected without source files, and More Structures fetch output was truncated.
 - Per the user's direction, intake code for analysis; preserve attribution/links. Only complete saved files count toward the 1,000-code target. Intake records remain separate from accepted mods in `mods/`.
 - Collected showcases: 18 distinct mods with published source; the durability fixed copy is an additional source variant (19 source files total).
 - New code collections: Free.Skins!!!, Ore Alert (Staff Only), and Hunger System, each with setup notes and VM smoke tests.

@@ -18,6 +18,8 @@ Code captured/transcribed from Workshop `/code` pages for one-by-one static revi
 | [Effortless Building mod remake](https://bloxdhub.com/workshop/effortless-building-mod-remake-m1968) · mustarddd | 727 | complete | Accepted after VM tests | Creative-mode gate, 4,000-block volume cap and 50 edits/tick make the bulk tool bounded. Shared global queue and no world-region allowlist noted; see curated `mods/` copy and tests. |
 | [Long Range Teleporter](https://bloxdhub.com/workshop/long-range-teleporter-m31) · Crownix | 3.9k | complete | Reject | On join, writes the teleporter item directly into inventory slot 0 whenever the item is absent; can overwrite an unrelated item. No cooldown; repeated 600-block scans on click. |
 | [NOT ENOUGH ANIMATIONS!!](https://bloxdhub.com/workshop/not-enough-animations-m2082) · mustarddd | 2.8k | complete | Accepted after VM tests | Useful set of movement/combat/eating animations. Three mock tests pass; per-tick body-block scans and live API/visual behavior still need observation. See curated `mods/` copy. |
+| [Planes Mod](https://bloxdhub.com/workshop/planes-mod-m1001) · Lokopoko | 692 (2026-12-23) | complete | Reject | No assignment path ever changes `activePlane` from null in the fetched code; yet it contains an unlimited-use Nuke (80-block radius), 200 impulse and fall damage disabled. Description/comments indicate missing setup code blocks; do not use standalone. |
+| [ULTIMATE Mace Mod](https://bloxdhub.com/workshop/ultimate-mace-mod-m1999) · lincolnearley | 870 (2026-12-23) | complete | Hold for balance/API tests | Tiered fall damage and shockwave idea is useful, but maximum 500 damage and six-tick invincibility are high-impact; comments report wind-burst failures. |
 
 ## Captured source files
 
@@ -33,5 +35,7 @@ Code captured/transcribed from Workshop `/code` pages for one-by-one static revi
 - `effortless-building-mod-remake-m1968/world-code.js`
 - `long-range-teleporter-m31/world-code.js`
 - `not-enough-animations-m2082/world-code.js`
+- `planes-mod-m1001/world-code.js`
+- `ultimate-mace-mod-m1999/world-code.js`
 
 Count only complete saved source files as intake. Listing records, fetched page fragments, and incomplete multi-part sources do not count.
