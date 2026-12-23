@@ -4,9 +4,9 @@
 
 ## Collection rules
 
-1. Build a complete metadata intake from the live scrollable Workshop listings before judging the whole catalog. Record each showcase's stable item ID/slug, title, creator, category, displayed uses (with snapshot date), and canonical URL in `WORKSHOP-INVENTORY.csv`; deduplicate overlaps from sort/filter views.
-2. Intake all showcase references regardless of popularity, then review source one item at a time in descending displayed-use order so the most-used work gets examined first. The user estimates about 1,000 code/mod showcases; verify the final count from the exhausted unique-ID inventory rather than assuming it.
-3. Track inventory rows, reviewed items, and source files as separate counts. Do not treat sitemap chunks, one scroll batch, or README catalog size as the site-wide total.
+1. Phase 1 is raw intake only: save each complete source verbatim under `workshop-intake/untested-codes/<stable-item-id>/` with `SOURCE.md`; update that folder's `INVENTORY.csv`. Do not analyze or curate during this phase. Keep each showcase's ID/slug, title, creator, usage snapshot/date, URL, and source file list; deduplicate by stable ID.
+2. Build the bulk source intake first, using the live scrollable Workshop listings. The user estimates around 1,000 codes; verify the target against the exhausted unique-ID inventory, and distinguish complete captures from partial fetches. Do not report completeness based on sitemap chunks or one listing batch.
+3. After a batch is dumped, switch to phase 2: analyze files one by one in descending displayed uses, record findings in `WORKSHOP-INVENTORY.csv`, reject bad entries, and promote useful ones into `mods/`. Keep raw dumps unchanged for audit.
 4. Treat Workshop uploads as free to reuse for this project per the user's direction. Intake the actual source code, preserve the original showcase URL/creator attribution, then analyze and filter it. Reject code that is harmful, broken, redundant, or not useful; add only useful, safe code to the curated collection. Keep a record of review findings and distinguish source intake from acceptance.
 5. Record whether conclusions come from code inspection, mock tests, or user-reported in-game testing. Never label a mock test as an in-game test.
 6. Keep a pending queue for large or multi-part sources and finish static review before deciding whether to add them to the curated source collection.
@@ -14,7 +14,8 @@
 ## Current pass
 
 - `WORKSHOP-INVENTORY.csv` contains 65 currently known unique showcases, including a 30-item popularity-listing batch. Thirty rows have use-count snapshots; 23 of that batch showed at least 500 uses. This is still only a partial inventory.
-- Continue the open review queue in descending dated uses: Mega Admin Commands and Totem (about 1.5k each), cool sets and tools (1.2k), YT rank + Super Rank (963), Ultimate Mace regression (870, already collected), Custom Skin Bundle (783), Durability SMP guide (780), Ultimate Admin Commands (771), then REDSTONE (690). NOT ENOUGH ANIMATIONS!! was accepted; Spear PvP Kit was rejected. Counts are dated snapshots, not a live ranking.
+- Current phase is bulk source intake, not further analysis. `workshop-intake/untested-codes/INVENTORY.csv` is the raw-drop ledger; it currently has zero captured rows. Previously analyzed/collected items remain in their existing folders and are not reclassified as untested.
+- Once raw intake is complete, resume analysis by displayed-use order. The next known review queue begins with Mega Admin Commands and Totem (~1.5k each), then cool sets and tools (1.2k), YT rank + Super Rank (963), and remaining pending entries. Counts are dated snapshots, not a live ranking.
 - Fourteen complete code transcriptions are in `workshop-intake/`; Effortless Building and NOT ENOUGH ANIMATIONS!! have also been promoted to `mods/` after three VM tests each. Five other captures remain pending API/mock review; seven are rejected. Two large sources were reviewed and rejected without source files, and More Structures fetch output was truncated.
 - Per the user's direction, intake code for analysis; preserve attribution/links. Only complete saved files count toward the 1,000-code target. Intake records remain separate from accepted mods in `mods/`.
 - Curated collection: 20 distinct showcase sources (21 files including the fixed durability variant). The 14 intake transcriptions are tracked separately; two accepted items have review copies there.

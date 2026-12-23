@@ -6,7 +6,9 @@ A curated collection and analysis of verified mods, scripts, and code snippets f
 
 ```
 README.md                  what this is, plus a table of every mod: name, creator, category, verdict, link
-REVIEWS.md                 the detailed reviews and notes for all analyzed mods
+REVIEWS.md                 the detailed reviews and notes for analyzed mods
+WORKSHOP-INVENTORY.csv     full metadata ledger and phase-2 review status
+workshop-intake/untested-codes/<item-id>/  verbatim raw code dumps, before analysis
 mods/<category>/<mod>/
   world-code.js            the creator's World Code, unchanged (if applicable)
   code-block-1.js          each code block, unchanged (if applicable)
