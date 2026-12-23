@@ -1,6 +1,6 @@
 # Bloxdhub Workshop coverage roadmap
 
-**Goal:** intake and review source code from Bloxdhub Workshop mod/code showcases one by one; reject bad entries and keep useful ones. The user estimates around 1,000 showcase codes. The metadata ledger currently has 68 unique entries. Separately, the curated `mods/` tree has 20 distinct showcase sources (21 files including a fixed variant), and 14 previously reviewed source transcriptions remain in their legacy folders.
+**Goal:** intake and review source code from Bloxdhub Workshop mod/code showcases one by one; reject bad entries and keep useful ones. The user estimates around 1,000 showcase codes. The metadata ledger currently has 70 unique entries. Separately, the curated `mods/` tree has 20 distinct showcase sources (21 files including a fixed variant), and 14 previously reviewed source transcriptions remain in their legacy folders.
 
 ## Collection rules
 
@@ -13,7 +13,7 @@
 
 ## Current pass
 
-- `WORKSHOP-INVENTORY.csv` contains 68 unique showcase records; it remains a partial inventory, not a complete enumeration.
+- `WORKSHOP-INVENTORY.csv` contains 70 unique showcase records; it remains a partial inventory, not a complete enumeration. Sire's orbitals (596 uses), Working Artillery (512 uses), and More Animals (99 uses) are newly tracked candidates; their full live code-page chunks have been fetched, but raw source files are not yet persisted, so they do not count as captures.
 - `workshop-intake/untested-codes/INVENTORY.csv` has 60 unique records: 28 are explicitly labeled as copies of previously screened sources, while 32 are labeled as fresh page captures. These are ledger labels, not a verified count of distinct, complete, eligible captures; verify source/page completeness and the approximately 50-use threshold before counting toward the user's batch target. The recent reconciliation removed seven unsupported fresh-complete claims.
 - Once raw intake is complete, resume analysis by displayed-use order. The next known review queue begins with Mega Admin Commands and Totem (~1.5k each), then cool sets and tools (1.2k), YT rank + Super Rank (963), and remaining pending entries. Counts are dated snapshots, not a live ranking.
 - Fourteen complete code transcriptions are in `workshop-intake/`; Effortless Building and NOT ENOUGH ANIMATIONS!! have also been promoted to `mods/` after three VM tests each. Five other captures remain pending API/mock review; seven are rejected. Two large sources were reviewed and rejected without source files, and More Structures fetch output was truncated.
